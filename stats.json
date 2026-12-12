@@ -1,7 +1,7 @@
 {
  "items": {
   "calculator": {
-   "downloads": 2,
+   "downloads": 3,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -226,17 +226,17 @@
   },
   "fly-code1-calcuvav13premiumui": {
    "downloads": 0,
-   "likes": 1,
+   "likes": 2,
    "rating": 5.0,
-   "ratings": 1,
+   "ratings": 2,
    "histogram": [
     0,
     0,
     0,
     0,
-    1
+    2
    ],
-   "reviews": 1
+   "reviews": 2
   }
  }
 }
