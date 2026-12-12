@@ -21,7 +21,16 @@ for i in ids:
         errors.append(f"'{i}' must start with your GitHub name: {author}-")
     sub = os.path.join(root, "submissions", i + ".json")
     if not os.path.exists(sub):
-        errors.append(f"missing submissions/{i}.json")
+        # the file was deleted: an "unpublish" request — only the app's own publisher may do that
+        if f"submissions/{i}.json" in changed:
+            idx = json.load(open(os.path.join(root, "index.json"), encoding="utf-8"))
+            owner = next(((it.get("publisher") or "").lower() for it in idx["items"] if it.get("id") == i), author)
+            if owner != author:
+                errors.append(f"{i}: only @{owner} can unpublish this app")
+            else:
+                print(f"::notice title=Unpublish::@{author} asks to remove {i} from the store")
+        else:
+            errors.append(f"missing submissions/{i}.json")
         continue
     item = json.load(open(sub, encoding="utf-8"))
     if (item.get("publisher") or "").lower() != author:
