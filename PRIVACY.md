@@ -1,0 +1,63 @@
+# KODRIX Privacy Policy
+
+_Last updated: 13 December 2026_
+
+KODRIX is an app for building Android apps on your phone, made by **JENVIX**. This page explains what KODRIX keeps, what it sends, and where it sends it.
+
+## The short version
+
+- KODRIX has **no servers of its own**, **no ads** and **no analytics or tracking**.
+- Your projects stay **on your phone** unless you choose to send them somewhere.
+- Your keys (GitHub sign-in, AI API keys) are stored **encrypted on your phone**.
+- KODRIX only talks to **GitHub** and to **the AI service you choose**, and only when you use those features.
+
+## What stays on your phone
+
+- **Your projects and files.** They are saved in KODRIX's private storage. If you turn on folder sync, they are also copied to the folder you picked.
+- **Settings**, such as theme, editor options and notification choices.
+- **Your GitHub sign-in and AI API keys.** They are encrypted with a key kept in the Android Keystore.
+
+Uninstalling KODRIX deletes all of this. Make a backup first (Settings → Backup) if you want to keep your projects.
+
+## What is sent, and when
+
+### GitHub
+When you sign in with GitHub, KODRIX uses your account to do what you ask:
+
+- **Cloud builds:** your project is uploaded to your own GitHub repository and built with GitHub Actions.
+- **Push / pull:** your code goes to and from the repositories you choose.
+- **Explore (the KODRIX store):** see below.
+- **Follow and profile:** your public GitHub profile (name, picture, bio) is shown in the app.
+
+GitHub's own privacy statement applies to everything stored on GitHub: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
+
+### AI assistant
+If you add an AI API key (for example Gemini, OpenAI or Claude), the messages you write to the assistant are sent to **that** provider. With **Project context** on (Settings), the open file is sent too. Nothing is sent to any AI service unless you use the assistant. The provider's own privacy policy applies.
+
+### Explore (the KODRIX store)
+Explore runs on a **public** GitHub repository: https://github.com/jenvix-dev/kodrix-store
+
+- **Publishing an app** sends the project, its icon, screenshots and description to that repository. Once approved, **anyone can see and download it.** Builds and secret files (keys, `local.properties`, `.env`) are left out.
+- **Reviews, likes and reports** are posted as public GitHub comments, reactions and issues under your GitHub name.
+- **Install counts** come from GitHub's download counter. KODRIX does not record who installed what.
+
+### Bug reports
+"Report a bug" opens a GitHub issue that you can read and edit before sending. It adds your KODRIX version, phone model and Android version.
+
+## Notifications
+If you allow notifications, KODRIX checks GitHub about once an hour for news about **your own** published apps (approved, not accepted, new reviews). You can turn this off in Settings → Notifications.
+
+## Children
+KODRIX is not made for children under 13 and does not knowingly collect information from them.
+
+## Your choices
+- Sign out of GitHub at any time (Profile → Sign out). You can also remove KODRIX's access from your GitHub settings.
+- Delete your AI keys in Settings → AI.
+- Remove your published app from Explore (Profile → My Apps → Unpublish).
+- Delete a review you wrote from the app's page.
+
+## Changes
+If this policy changes, the new version is published on this page with a new date.
+
+## Contact
+Questions? Open an issue: https://github.com/jenvix-dev/kodrix-store/issues
