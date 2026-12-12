@@ -79,6 +79,56 @@ for i in ids:
             errors.append(f"{i}: {same} of {len(mine)} source files are the same as '{name}' by {owner}. "
                           "Publishing someone else's app is not allowed.")
 
+# ---- safety notes for the reviewer (shown in KODRIX Store Admin; they don't fail the check)
+RISKY_PERMS = {
+    "READ_SMS": "reads SMS", "SEND_SMS": "sends SMS", "RECEIVE_SMS": "receives SMS",
+    "READ_CONTACTS": "reads contacts", "READ_CALL_LOG": "reads call log", "CALL_PHONE": "makes calls",
+    "ACCESS_FINE_LOCATION": "exact location", "ACCESS_BACKGROUND_LOCATION": "location in background",
+    "RECORD_AUDIO": "microphone", "CAMERA": "camera", "READ_PHONE_STATE": "phone identity",
+    "BIND_ACCESSIBILITY_SERVICE": "accessibility service (can read the screen)",
+    "SYSTEM_ALERT_WINDOW": "draws over other apps", "REQUEST_INSTALL_PACKAGES": "installs other apps",
+    "MANAGE_EXTERNAL_STORAGE": "all files access", "QUERY_ALL_PACKAGES": "sees all installed apps",
+}
+RISKY_CODE = {
+    "DexClassLoader": "loads code at runtime", "PathClassLoader": "loads code at runtime",
+    "Runtime.getRuntime().exec": "runs shell commands", "ProcessBuilder": "runs shell commands",
+    "getDeviceId": "reads device ID", "SmsManager": "uses SMS", "addJavascriptInterface": "exposes app to web pages",
+    "setJavaScriptEnabled(true)": "runs JavaScript in a WebView",
+}
+
+def safety(path):
+    notes = []
+    try:
+        with zipfile.ZipFile(path) as z:
+            for n in z.namelist():
+                if n.endswith("AndroidManifest.xml"):
+                    text = z.read(n).decode("utf-8", "ignore")
+                    for perm, why in RISKY_PERMS.items():
+                        if "permission." + perm in text or ("permission" in text and perm in text):
+                            notes.append(f"asks for {perm} ({why})")
+                elif n.endswith(SOURCE):
+                    text = z.read(n).decode("utf-8", "ignore")
+                    for pat, why in RISKY_CODE.items():
+                        if pat in text:
+                            notes.append(f"code uses {pat} ({why}) in {n.split('/', 1)[-1]}")
+                    for url in set(re.findall(r'"(https?://[^"\s]{4,80})"', text)):
+                        notes.append(f"talks to {url}")
+    except (zipfile.BadZipFile, OSError):
+        notes.append("zip could not be opened")
+    return sorted(set(notes))[:25]
+
+for i in ids:
+    sub = os.path.join(root, "submissions", i + ".json")
+    if not os.path.exists(sub):
+        continue
+    z = os.path.join(root, json.load(open(sub, encoding="utf-8")).get("zip") or "")
+    if os.path.isfile(z):
+        notes = safety(z)
+        for n in notes:
+            print(f"::warning title=Safety::{n}")
+        if not notes:
+            print("::notice title=Safety::No risky permissions or code found")
+
 if errors:
     print("\n".join("✗ " + e for e in errors))
     sys.exit(1)
