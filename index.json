@@ -377,7 +377,7 @@
       "publisher": "fly-code1",
       "kind": "project",
       "language": "Java",
-      "featured": false,
+      "featured": true,
       "accent": "#FF941A",
       "updated": "2026-12-12",
       "zip": "downloads/fly-code1-calcuvav13premiumui.zip",
