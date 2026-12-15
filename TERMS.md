@@ -1,6 +1,6 @@
 # KODRIX Terms of Use
 
-_Last updated: 15 December 2026_
+_Last updated: 16 December 2026_
 
 By using KODRIX (made by **JENVIX**) you agree to these terms.
 
@@ -30,6 +30,12 @@ Before your first app, review or reply, KODRIX asks you to accept these terms. W
 ## 3a. Reporting and enforcement
 - Anyone can report an app (**Report app**), a review (**Report review**) or an AI answer (**Report**) from inside KODRIX. Reports go to the KODRIX team.
 - The team reviews reports and removes content that breaks these terms. People who break them repeatedly or seriously are **blocked from publishing, reviewing and replying in Explore**.
+
+## 3b. KODRIX Premium and ads
+- The free version of KODRIX shows ads. **KODRIX Premium** removes ads and unlocks everything.
+- Premium is an auto-renewing subscription (1, 3, 6 or 12 months) sold through Google Play at the price shown before you pay. It renews until you cancel; cancel any time in Google Play → Payments & subscriptions. Refunds follow Google Play's refund policy.
+- Premium can only be bought inside the app through Google Play. We never sell Premium any other way. Contest prizes are given as Google Play promo codes under the [KODRIX Contest Rules](CONTEST_RULES.md), which start a free trial of the subscription in Google Play; it renews at the normal price unless you cancel before the trial ends. KODRIX team members may get Premium for free; this can't be sold, exchanged or transferred.
+- Features included in Premium may change over time; we won't take away the "no ads" benefit during a paid period.
 
 ## 4. Official apps and badges
 Apps marked **KODRIX** with the verified badge are published by the KODRIX team. Owner, Admin and Moderator badges show members of the store team.

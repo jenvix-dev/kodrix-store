@@ -1,15 +1,16 @@
 # KODRIX Privacy Policy
 
-_Last updated: 15 December 2026_
+_Last updated: 15 December 2026 (ads and Premium added)_
 
 KODRIX is an app for building Android apps on your phone, made by **JENVIX**. This page explains what KODRIX keeps, what it sends, and where it sends it.
 
 ## The short version
 
-- KODRIX has **no servers of its own**, **no ads** and **no analytics or tracking**.
+- KODRIX has **no servers of its own** and **no analytics** of its own.
+- The free version shows **ads from Google AdMob**. **KODRIX Premium** (a Google Play subscription) removes them.
 - Your projects stay **on your phone** unless you choose to send them somewhere.
 - Your keys (GitHub sign-in, AI API keys) are stored **encrypted on your phone**.
-- KODRIX only talks to **GitHub** and to **the AI service you choose**, and only when you use those features.
+- KODRIX talks to **GitHub** and **the AI service you choose** when you use those features, to **Google AdMob** to show ads to free users, and to **Google Play** for updates and Premium.
 
 ## What stays on your phone
 
@@ -52,6 +53,14 @@ When you report an app, a review or an AI answer, the report is posted as a publ
 
 ### App updates
 KODRIX checks Google Play for a newer version using Google Play's in-app update service. Updates are downloaded and installed by Google Play.
+
+### Ads (free version)
+KODRIX uses **Google AdMob** to show ads: video ad cards in Explore, banners in Plugins, and sometimes a full-screen ad when you open a project from Explore. To show and measure ads, Google may collect and use your device's advertising ID, IP address and information about ad interactions, and may show personalized ads where the law allows. In the European Economic Area, the UK and Switzerland, Google's consent form asks you first; you can change your choice in Settings → Privacy → Ad privacy choices. You can reset or delete your advertising ID in your phone's Android settings. Google's policy: https://policies.google.com/technologies/partner-sites
+
+Premium users see no ads, and KODRIX does not start AdMob for them.
+
+### KODRIX Premium
+Premium is a subscription sold through **Google Play**. Google handles the payment; KODRIX never sees your card or payment details. The app only asks Google Play whether your account has an active Premium subscription.
 
 ## Notifications
 If you allow notifications, KODRIX checks GitHub about once an hour for news about **your own** published apps (approved, not accepted, new reviews). You can turn this off in Settings → Notifications.
