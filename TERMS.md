@@ -1,6 +1,6 @@
 # KODRIX Terms of Use
 
-_Last updated: 13 December 2026_
+_Last updated: 15 December 2026_
 
 By using KODRIX (made by **JENVIX**) you agree to these terms.
 
@@ -8,22 +8,28 @@ By using KODRIX (made by **JENVIX**) you agree to these terms.
 - KODRIX helps you write, build and share Android apps. Use it lawfully and don't use it to harm anyone.
 - To use GitHub features you need a GitHub account, and GitHub's terms apply too.
 - AI features use the AI service you choose, with your own API key. That service's terms and costs apply.
+- Don't use the AI assistant to make malicious code or harmful content. If an AI answer is offensive or harmful, tap **Report** under it.
 
 ## 2. Your projects
 - Your code is yours. KODRIX does not claim any rights to it.
 - You are responsible for keeping copies of your work. Use Settings → Backup.
 
 ## 3. Publishing to Explore
-When you publish an app to Explore:
+Before your first app, review or reply, KODRIX asks you to accept these terms. When you publish an app to Explore:
 - You confirm you own it or have the right to share it.
 - You allow other KODRIX users to download it, run it and change it **for themselves**.
 - Others may **not** publish your app as their own, and you may not publish someone else's app as yours. KODRIX checks for copies.
 - Apps are reviewed before they appear. The KODRIX team may decline or remove any app, review or account activity that breaks these terms, for example:
   - malware, spyware or anything that steals data or harms a phone
   - copied work, or content that infringes someone's rights
-  - hateful, sexual, violent or illegal content
-  - spam or misleading apps
-- Reviews must be honest and respectful. Abusive or fake reviews may be removed.
+  - hateful, harassing, sexual, violent or illegal content
+  - **any content that sexualizes or exploits children. This is never allowed, and we report it to the authorities.**
+  - spam, misleading apps, or other people's personal information
+- Reviews and replies must be honest and respectful. Abusive or fake reviews may be removed.
+
+## 3a. Reporting and enforcement
+- Anyone can report an app (**Report app**), a review (**Report review**) or an AI answer (**Report**) from inside KODRIX. Reports go to the KODRIX team.
+- The team reviews reports and removes content that breaks these terms. People who break them repeatedly or seriously are **blocked from publishing, reviewing and replying in Explore**.
 
 ## 4. Official apps and badges
 Apps marked **KODRIX** with the verified badge are published by the KODRIX team. Owner, Admin and Moderator badges show members of the store team.

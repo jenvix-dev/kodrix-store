@@ -1,6 +1,6 @@
 # KODRIX Privacy Policy
 
-_Last updated: 13 December 2026_
+_Last updated: 15 December 2026_
 
 KODRIX is an app for building Android apps on your phone, made by **JENVIX**. This page explains what KODRIX keeps, what it sends, and where it sends it.
 
@@ -43,6 +43,15 @@ Explore runs on a **public** GitHub repository: https://github.com/jenvix-dev/ko
 
 ### Bug reports
 "Report a bug" opens a GitHub issue that you can read and edit before sending. It adds your KODRIX version, phone model and Android version.
+
+### Crash reports
+If KODRIX crashes, it asks you the next time it opens whether to send the error. Only if you tap **Send**, a public GitHub issue is made with the error details (the stack trace), your KODRIX version, phone model and Android version. It does not include your code or files. You can turn this off in Settings → Privacy → Crash reports.
+
+### Reporting content
+When you report an app, a review or an AI answer, the report is posted as a public GitHub issue. A review report includes the review text; an AI report includes the first part of that AI answer only, not your question or your code.
+
+### App updates
+KODRIX checks Google Play for a newer version using Google Play's in-app update service. Updates are downloaded and installed by Google Play.
 
 ## Notifications
 If you allow notifications, KODRIX checks GitHub about once an hour for news about **your own** published apps (approved, not accepted, new reviews). You can turn this off in Settings → Notifications.
