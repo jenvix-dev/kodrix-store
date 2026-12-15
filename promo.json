@@ -1,5 +1,7 @@
 {
-  "on": false,
+  "on": true,
   "title": "",
-  "until": 0
+  "until": 1797982729967,
+  "about": "",
+  "rules": ""
 }
