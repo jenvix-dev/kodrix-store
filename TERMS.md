@@ -34,8 +34,22 @@ Before your first app, review or reply, KODRIX asks you to accept these terms. W
 ## 3b. KODRIX Premium and ads
 - The free version of KODRIX shows ads. **KODRIX Premium** removes ads and unlocks everything.
 - Premium is an auto-renewing subscription (1, 3, 6 or 12 months) sold through Google Play at the price shown before you pay. It renews until you cancel; cancel any time in Google Play → Payments & subscriptions. Refunds follow Google Play's refund policy.
-- Premium can only be bought inside the app through Google Play. We never sell Premium any other way. Contest prizes are given as Google Play promo codes under the [KODRIX Contest Rules](CONTEST_RULES.md), which start a free trial of the subscription in Google Play; it renews at the normal price unless you cancel before the trial ends. KODRIX team members may get Premium for free; this can't be sold, exchanged or transferred.
+- Premium can only be bought inside the app through Google Play. We never sell Premium any other way. Contest prizes are given as Google Play promo codes (see section 3c), which start a free trial of the subscription in Google Play; it renews at the normal price unless you cancel before the trial ends. KODRIX team members may get Premium for free; this can't be sold, exchanged or transferred.
 - Features included in Premium may change over time; we won't take away the "no ads" benefit during a paid period.
+
+## 3c. Contests
+These rules apply to every KODRIX contest, giveaway and challenge. Each contest's name, dates and how to win are announced on our official pages and in the app (**Premium → Redeem**); if an announcement differs from these rules, the announcement applies for that contest.
+- **Organizer:** JENVIX. **Google, Facebook and other platforms are not sponsors of any KODRIX contest and are not involved in it in any way.**
+- **Free to enter:** you never have to buy, pay or subscribe to join or win. Buying Premium does not improve your chance of winning.
+- **Who can join:** anyone who can use Google Play in their country. Under 18? Ask a parent or guardian first. KODRIX team members and their close family can't win.
+- **Entering:** follow the announcement and enter during the contest dates. One account per person; multiple or fake accounts and bots are disqualified.
+- **Your entry:** must be your own work, with nothing illegal, hateful, sexual, violent, harmful, misleading or malicious. You let the KODRIX team show your entry, with your username, to announce the contest; you keep ownership.
+- **Winners:** picked by judging or random draw as the announcement says; the team's decision is final. Winners are announced on our official pages and contacted by message, and must reply within 7 days or another winner may be picked.
+- **Prizes:** a Google Play promo code for a free trial of KODRIX Premium (length in the announcement). **When the trial ends it renews at the normal price unless you cancel before then** (Play Store → Payments & subscriptions). Redeem before the date we give; unused codes expire. One prize per person per contest; prizes can't be exchanged for cash, sold or transferred.
+- **Stay safe:** **we will never ask for a password, an OTP or verification code, card or bKash/Nagad details, or any payment to give a prize.** Anyone who does is a scammer; report them to us.
+- **Disqualification:** cheating, fake accounts, copied work, breaking these terms or abusing others can lose an entry or a prize.
+- **Your information:** used only to run the contest and reach winners; never sold. See the [Privacy Policy](PRIVACY.md).
+- **Changes:** we may change, pause or cancel a contest if something outside our control stops it from running fairly, and will post any change on our official pages.
 
 ## 4. Official apps and badges
 Apps marked **KODRIX** with the verified badge are published by the KODRIX team. Owner, Admin and Moderator badges show members of the store team.
