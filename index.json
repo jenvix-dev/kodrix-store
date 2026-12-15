@@ -10,7 +10,7 @@
       "featured": true,
       "accent": "#FF9F1C",
       "updated": "2026-12-11",
-      "zip": "downloads/calculator.zip",
+      "zip": "downloads\/calculator.zip",
       "tags": [
         "utility",
         "scientific",
@@ -19,9 +19,9 @@
       "description": "Basic and scientific calculator with live results, history and copy.",
       "category": "Utility",
       "size": "1.1 MB",
-      "icon": "icons/calculator.png",
+      "icon": "icons\/calculator.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-calculator/calculator.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-calculator\/calculator.zip",
       "reviews": 2
     },
     {
@@ -33,7 +33,7 @@
       "featured": true,
       "accent": "#4F46E5",
       "updated": "2026-12-11",
-      "zip": "downloads/unitconverter.zip",
+      "zip": "downloads\/unitconverter.zip",
       "tags": [
         "utility",
         "length",
@@ -43,9 +43,9 @@
       "description": "Eight categories, swap, copy and every unit at once. Includes katha and bigha.",
       "category": "Utility",
       "size": "1.1 MB",
-      "icon": "icons/unitconverter.png",
+      "icon": "icons\/unitconverter.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-unitconverter/unitconverter.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-unitconverter\/unitconverter.zip",
       "reviews": 3
     },
     {
@@ -57,7 +57,7 @@
       "featured": true,
       "accent": "#0E9F6E",
       "updated": "2026-12-11",
-      "zip": "downloads/todo.zip",
+      "zip": "downloads\/todo.zip",
       "tags": [
         "productivity",
         "tasks",
@@ -66,9 +66,9 @@
       "description": "Tasks with priority, due date and time, filters, progress and swipe to delete.",
       "category": "Productivity",
       "size": "1.1 MB",
-      "icon": "icons/todo.png",
+      "icon": "icons\/todo.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-todo/todo.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-todo\/todo.zip",
       "reviews": 4
     },
     {
@@ -80,7 +80,7 @@
       "featured": true,
       "accent": "#7C3AED",
       "updated": "2026-12-11",
-      "zip": "downloads/notes.zip",
+      "zip": "downloads\/notes.zip",
       "tags": [
         "productivity",
         "folders",
@@ -89,9 +89,9 @@
       "description": "Colorful notes with folders, favorites, search, share and autosave.",
       "category": "Productivity",
       "size": "1.1 MB",
-      "icon": "icons/notes.png",
+      "icon": "icons\/notes.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-notes/notes.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-notes\/notes.zip",
       "reviews": 5
     },
     {
@@ -103,7 +103,7 @@
       "featured": true,
       "accent": "#F2545B",
       "updated": "2026-12-11",
-      "zip": "downloads/focustimer.zip",
+      "zip": "downloads\/focustimer.zip",
       "tags": [
         "pomodoro",
         "focus",
@@ -112,9 +112,9 @@
       "description": "Pomodoro timer with focus and break modes, notifications, streaks and a weekly chart.",
       "category": "Productivity",
       "size": "1.1 MB",
-      "icon": "icons/focustimer.png",
+      "icon": "icons\/focustimer.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-focustimer/focustimer.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-focustimer\/focustimer.zip",
       "reviews": 6
     },
     {
@@ -126,7 +126,7 @@
       "featured": true,
       "accent": "#0F8B8D",
       "updated": "2026-12-11",
-      "zip": "downloads/habits.zip",
+      "zip": "downloads\/habits.zip",
       "tags": [
         "habits",
         "streaks",
@@ -135,9 +135,9 @@
       "description": "Daily habits with emoji, streaks, a 7-day row and a 16-week heatmap.",
       "category": "Productivity",
       "size": "1.1 MB",
-      "icon": "icons/habits.png",
+      "icon": "icons\/habits.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-habits/habits.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-habits\/habits.zip",
       "reviews": 7
     },
     {
@@ -149,7 +149,7 @@
       "featured": true,
       "accent": "#2563EB",
       "updated": "2026-12-11",
-      "zip": "downloads/expenses.zip",
+      "zip": "downloads\/expenses.zip",
       "tags": [
         "money",
         "budget",
@@ -158,9 +158,9 @@
       "description": "Income and expenses by month, budget bar, category donut chart and CSV export.",
       "category": "Finance",
       "size": "1.1 MB",
-      "icon": "icons/expenses.png",
+      "icon": "icons\/expenses.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-expenses/expenses.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-expenses\/expenses.zip",
       "reviews": 8
     },
     {
@@ -172,7 +172,7 @@
       "featured": true,
       "accent": "#DB2777",
       "updated": "2026-12-11",
-      "zip": "downloads/colorstudio.zip",
+      "zip": "downloads\/colorstudio.zip",
       "tags": [
         "colors",
         "palette",
@@ -181,9 +181,9 @@
       "description": "Color picker, harmonies, contrast checker and a palette generator with locks.",
       "category": "Design",
       "size": "1.1 MB",
-      "icon": "icons/colorstudio.png",
+      "icon": "icons\/colorstudio.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-colorstudio/colorstudio.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-colorstudio\/colorstudio.zip",
       "reviews": 9
     },
     {
@@ -195,18 +195,18 @@
       "featured": true,
       "accent": "#EA580C",
       "updated": "2026-12-11",
-      "zip": "downloads/inventory.zip",
+      "zip": "downloads\/inventory.zip",
       "tags": [
         "stock",
         "products",
         "csv"
       ],
-      "description": "Track stock with quick +/− buttons, low-stock alerts, stock value, history and CSV export.",
+      "description": "Track stock with quick +\/− buttons, low-stock alerts, stock value, history and CSV export.",
       "category": "Business",
       "size": "1.1 MB",
-      "icon": "icons/inventory.png",
+      "icon": "icons\/inventory.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-inventory/inventory.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-inventory\/inventory.zip",
       "reviews": 10
     },
     {
@@ -218,7 +218,7 @@
       "featured": true,
       "accent": "#16A34A",
       "updated": "2026-12-11",
-      "zip": "downloads/pos.zip",
+      "zip": "downloads\/pos.zip",
       "tags": [
         "sales",
         "cart",
@@ -227,9 +227,9 @@
       "description": "Tap products into a cart, take cash with change, share receipts and see today's sales.",
       "category": "Business",
       "size": "1.1 MB",
-      "icon": "icons/pos.png",
+      "icon": "icons\/pos.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-pos/pos.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-pos\/pos.zip",
       "reviews": 11
     },
     {
@@ -241,7 +241,7 @@
       "featured": true,
       "accent": "#0284C7",
       "updated": "2026-12-11",
-      "zip": "downloads/invoice.zip",
+      "zip": "downloads\/invoice.zip",
       "tags": [
         "invoice",
         "pdf",
@@ -250,9 +250,9 @@
       "description": "Invoices with line items, discount and tax, paid status, customer list and PDF sharing.",
       "category": "Business",
       "size": "1.1 MB",
-      "icon": "icons/invoice.png",
+      "icon": "icons\/invoice.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-invoice/invoice.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-invoice\/invoice.zip",
       "reviews": 12
     },
     {
@@ -264,7 +264,7 @@
       "featured": true,
       "accent": "#EAB308",
       "updated": "2026-12-11",
-      "zip": "downloads/fonts.zip",
+      "zip": "downloads\/fonts.zip",
       "tags": [
         "text",
         "unicode",
@@ -273,9 +273,9 @@
       "description": "Type once and copy your text in 32 fancy styles that paste into any app.",
       "category": "Creative",
       "size": "1.1 MB",
-      "icon": "icons/fonts.png",
+      "icon": "icons\/fonts.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-fonts/fonts.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-fonts\/fonts.zip",
       "reviews": 13
     },
     {
@@ -287,7 +287,7 @@
       "featured": true,
       "accent": "#BE123C",
       "updated": "2026-12-11",
-      "zip": "downloads/bio.zip",
+      "zip": "downloads\/bio.zip",
       "tags": [
         "bio",
         "social",
@@ -296,9 +296,9 @@
       "description": "Short bios for Instagram, X, LinkedIn and more, matched to each platform's character limit. Copy or save them.",
       "category": "Creative",
       "size": "1.1 MB",
-      "icon": "icons/bio.png",
+      "icon": "icons\/bio.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-bio/bio.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-bio\/bio.zip",
       "reviews": 14
     },
     {
@@ -310,7 +310,7 @@
       "featured": true,
       "accent": "#4D7C0F",
       "updated": "2026-12-11",
-      "zip": "downloads/currency.zip",
+      "zip": "downloads\/currency.zip",
       "tags": [
         "currency",
         "exchange",
@@ -319,9 +319,9 @@
       "description": "Live exchange rates for 38 currencies with flags, swap, quick list, and offline use of the last rates.",
       "category": "Finance",
       "size": "1.1 MB",
-      "icon": "icons/currency.png",
+      "icon": "icons\/currency.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-currency/currency.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-currency\/currency.zip",
       "reviews": 15
     },
     {
@@ -333,7 +333,7 @@
       "featured": true,
       "accent": "#7E22CE",
       "updated": "2026-12-11",
-      "zip": "downloads/wallpapers.zip",
+      "zip": "downloads\/wallpapers.zip",
       "tags": [
         "wallpaper",
         "gradient",
@@ -342,9 +342,9 @@
       "description": "60 wallpapers drawn with code. Change style and colors, set on home or lock screen, save to gallery.",
       "category": "Design",
       "size": "1.1 MB",
-      "icon": "icons/wallpapers.png",
+      "icon": "icons\/wallpapers.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-wallpapers/wallpapers.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-wallpapers\/wallpapers.zip",
       "reviews": 16
     },
     {
@@ -356,7 +356,7 @@
       "featured": true,
       "accent": "#0E7490",
       "updated": "2026-12-11",
-      "zip": "downloads/qr.zip",
+      "zip": "downloads\/qr.zip",
       "tags": [
         "qr",
         "barcode",
@@ -365,9 +365,9 @@
       "description": "Scan QR codes and barcodes with the camera or from photos, make your own colored QR codes, keep a history. Needs internet for the first build.",
       "category": "Utility",
       "size": "1.1 MB",
-      "icon": "icons/qr.png",
+      "icon": "icons\/qr.png",
       "screens": [],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-qr/qr.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-qr\/qr.zip",
       "reviews": 17
     },
     {
@@ -380,7 +380,7 @@
       "featured": true,
       "accent": "#FF941A",
       "updated": "2026-12-12",
-      "zip": "downloads/fly-code1-calcuvav13premiumui.zip",
+      "zip": "downloads\/fly-code1-calcuvav13premiumui.zip",
       "tags": [
         "calculator",
         "scientific calculator",
@@ -392,13 +392,13 @@
       "description": "CALCUVA is a modern all-in-one calculator designed to make everyday calculations simple and effortless. Enjoy a clean, premium interface with powerful calculation tools, scientific functions, percentage calculations, unit conversion, calculation history, and more. Fast, convenient, and easy to use — CALCUVA makes every calculation smarter.\n\nCALCUVA – Calculate Smarter. Live Simpler.",
       "category": "Utility",
       "size": "0.1 MB",
-      "icon": "icons/fly-code1-calcuvav13premiumui.png",
+      "icon": "icons\/fly-code1-calcuvav13premiumui.png",
       "screens": [
-        "screens/fly-code1-calcuvav13premiumui/1.jpg",
-        "screens/fly-code1-calcuvav13premiumui/2.jpg",
-        "screens/fly-code1-calcuvav13premiumui/3.jpg"
+        "screens\/fly-code1-calcuvav13premiumui\/1.jpg",
+        "screens\/fly-code1-calcuvav13premiumui\/2.jpg",
+        "screens\/fly-code1-calcuvav13premiumui\/3.jpg"
       ],
-      "download": "https://github.com/jenvix-dev/kodrix-store/releases/download/app-fly-code1-calcuvav13premiumui/fly-code1-calcuvav13premiumui.zip",
+      "download": "https:\/\/github.com\/jenvix-dev\/kodrix-store\/releases\/download\/app-fly-code1-calcuvav13premiumui\/fly-code1-calcuvav13premiumui.zip",
       "reviews": 18
     },
     {
@@ -420,7 +420,7 @@
       "name": "Capacitor",
       "author": "KODRIX",
       "kind": "plugin",
-      "language": "HTML/JS",
+      "language": "HTML\/JS",
       "accent": "#00E8A2",
       "updated": "2026-12-10",
       "description": "Turn an HTML, CSS and JS app into an Android app.",
@@ -429,9 +429,5 @@
       ],
       "category": "Framework"
     }
-  ],
-  "announcement": {
-    "text": "🔥 Special Offers & Updates!\n\nDiscover new apps, exclusive offers, featured projects, and exciting updates on KODRIX Explore. Don't miss out!",
-    "color": "amber"
-  }
+  ]
 }
