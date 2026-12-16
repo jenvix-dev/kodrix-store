@@ -74,8 +74,19 @@ KODRIX is not made for children under 13 and does not knowingly collect informat
 ## Your choices
 - Sign out of GitHub at any time (Profile → Sign out). You can also remove KODRIX's access from your GitHub settings.
 - Delete your AI keys in Settings → AI.
-- Remove your published app from Explore (Profile → My Apps → Unpublish).
+- Remove your published project from Explore (Profile → My Projects → Unpublish).
 - Delete a review you wrote from the app's page.
+
+## Delete your data
+KODRIX (by JENVIX) has no KODRIX accounts and no server of its own, so most of your data never leaves your phone. To delete your data:
+
+1. **On your phone:** uninstall KODRIX, or clear its storage (Android Settings → Apps → KODRIX → Storage → Clear storage). This deletes your projects, settings, saved GitHub sign-in and AI keys.
+2. **Reviews and replies:** open the project in Explore and delete your review, or delete your comment on GitHub.
+3. **Published projects:** Profile → My Projects → Unpublish. The project is removed from Explore.
+4. **Crash and content reports:** these are GitHub issues under your account; you can delete or edit them on GitHub.
+5. **Anything else, or if you can't do it yourself:** open an issue at https://github.com/jenvix-dev/kodrix-store/issues with the title "Delete my data" and your GitHub username. We delete your reviews, replies, published projects and reports from the KODRIX store within 30 days.
+
+What is kept: nothing from KODRIX itself. Data held by GitHub, Google Play, Google AdMob or the AI service you chose follows their own policies (for example, delete your advertising ID in Android settings, or your GitHub account at github.com/settings).
 
 ## Changes
 If this policy changes, the new version is published on this page with a new date.

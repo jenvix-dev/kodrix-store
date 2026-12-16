@@ -34,7 +34,7 @@ Before your first published project, review or reply, KODRIX asks you to accept 
 ## 3b. KODRIX Premium and ads
 - The free version of KODRIX shows ads. **KODRIX Premium** removes ads and unlocks everything.
 - Premium is an auto-renewing subscription (1, 3, 6 or 12 months) sold through Google Play at the price shown before you pay. It renews until you cancel; cancel any time in Google Play → Payments & subscriptions. Refunds follow Google Play's refund policy.
-- Premium can only be bought inside the app through Google Play. We never sell Premium any other way. Contest prizes are given as Google Play promo codes (see section 3c), which start a free trial of the subscription in Google Play; it renews at the normal price unless you cancel before the trial ends.
+- Premium can only be bought inside the app through Google Play. We never sell Premium any other way. Access codes exist only so Google Play's app reviewers can check Premium features; they are never sold or given to users. Contest prizes are given as Google Play promo codes (see section 3c), which start a free trial of the subscription in Google Play; it renews at the normal price unless you cancel before the trial ends.
 - Features included in Premium may change over time; we won't take away the "no ads" benefit during a paid period.
 
 ## 3c. Contests
