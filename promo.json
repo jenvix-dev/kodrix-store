@@ -1,7 +1,7 @@
 {
-  "on": true,
+  "on": false,
   "title": "KODRIX Creator Challenge – Test Contest",
-  "until": 1798587619621,
+  "until": 0,
   "about": "Participate in the KODRIX community, publish your best app or project on Explore, and showcase your creativity. One lucky participant will be selected as the winner by the KODRIX team.",
   "rules": "1. Only KODRIX users can participate.\n2. Each user can participate once.\n3. Fake submissions or copied projects are not allowed.\n4. The winner will be selected by the KODRIX team.\n5. This is a test contest for demonstration purposes only."
 }
