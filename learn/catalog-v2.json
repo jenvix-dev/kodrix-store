@@ -1,0 +1,3034 @@
+{
+ "version": 3,
+ "courses": [
+  {
+   "id": "java",
+   "icon": "java",
+   "levelNo": 1,
+   "language": "Java",
+   "level": {
+    "en": "Beginner",
+    "bn": "শুরুর স্তর"
+   },
+   "title": {
+    "en": "Java Programming",
+    "bn": "Java Programming"
+   },
+   "desc": {
+    "en": "The language behind many Android apps: variables, conditions, loops, classes.",
+    "bn": "অনেক Android app-এর ভাষা: variable, condition, loop, class।"
+   },
+   "lessons": [],
+   "planned": [
+    {
+     "en": "Java introduction",
+     "bn": "Java পরিচিতি"
+    },
+    {
+     "en": "Variables & data types",
+     "bn": "Variable আর data type"
+    },
+    {
+     "en": "Operators",
+     "bn": "Operator"
+    },
+    {
+     "en": "Conditions",
+     "bn": "Condition"
+    },
+    {
+     "en": "Loops",
+     "bn": "Loop"
+    },
+    {
+     "en": "Functions",
+     "bn": "Function"
+    },
+    {
+     "en": "OOP",
+     "bn": "OOP"
+    },
+    {
+     "en": "Classes & objects",
+     "bn": "Class আর object"
+    },
+    {
+     "en": "Collections",
+     "bn": "Collection"
+    },
+    {
+     "en": "Java for Android",
+     "bn": "Android-এর জন্য Java"
+    }
+   ]
+  },
+  {
+   "id": "kotlin",
+   "icon": "kotlin",
+   "levelNo": 1,
+   "language": "Kotlin",
+   "level": {
+    "en": "Beginner",
+    "bn": "শুরুর স্তর"
+   },
+   "title": {
+    "en": "Kotlin Programming",
+    "bn": "Kotlin Programming"
+   },
+   "desc": {
+    "en": "Google's favourite language for Android: short, safe and modern.",
+    "bn": "Android-এর জন্য Google-এর পছন্দের ভাষা: ছোট, নিরাপদ আর আধুনিক।"
+   },
+   "lessons": [],
+   "planned": [
+    {
+     "en": "Kotlin introduction",
+     "bn": "Kotlin পরিচিতি"
+    },
+    {
+     "en": "Variables & data types",
+     "bn": "Variable আর data type"
+    },
+    {
+     "en": "Conditions",
+     "bn": "Condition"
+    },
+    {
+     "en": "Loops",
+     "bn": "Loop"
+    },
+    {
+     "en": "Functions",
+     "bn": "Function"
+    },
+    {
+     "en": "Null safety",
+     "bn": "Null safety"
+    },
+    {
+     "en": "Classes & objects",
+     "bn": "Class আর object"
+    },
+    {
+     "en": "OOP",
+     "bn": "OOP"
+    },
+    {
+     "en": "Collections",
+     "bn": "Collection"
+    },
+    {
+     "en": "Advanced Kotlin",
+     "bn": "Advanced Kotlin"
+    }
+   ]
+  },
+  {
+   "id": "kmp",
+   "icon": "kmp",
+   "levelNo": 3,
+   "language": "Kotlin",
+   "level": {
+    "en": "Advanced",
+    "bn": "উচ্চ স্তর"
+   },
+   "title": {
+    "en": "Kotlin Multiplatform",
+    "bn": "Kotlin Multiplatform (KMP)"
+   },
+   "desc": {
+    "en": "Write code once and share it between Android, iOS and desktop.",
+    "bn": "একবার code লিখে Android, iOS আর desktop-এ ব্যবহার করো।"
+   },
+   "lessons": [],
+   "planned": [
+    {
+     "en": "KMP introduction",
+     "bn": "KMP পরিচিতি"
+    },
+    {
+     "en": "Project structure",
+     "bn": "Project structure"
+    },
+    {
+     "en": "Shared code",
+     "bn": "Shared code"
+    },
+    {
+     "en": "KMP architecture",
+     "bn": "KMP architecture"
+    },
+    {
+     "en": "Platform-specific code",
+     "bn": "Platform-specific code"
+    },
+    {
+     "en": "Compose Multiplatform",
+     "bn": "Compose Multiplatform"
+    },
+    {
+     "en": "Build and run",
+     "bn": "Build আর run"
+    },
+    {
+     "en": "Cross-platform projects",
+     "bn": "Cross-platform project"
+    }
+   ]
+  },
+  {
+   "id": "android-basics",
+   "icon": "android",
+   "levelNo": 1,
+   "language": "Java",
+   "level": {
+    "en": "Beginner",
+    "bn": "শুরুর স্তর"
+   },
+   "title": {
+    "en": "Android Development",
+    "bn": "Android Development"
+   },
+   "desc": {
+    "en": "Build real apps step by step: screens, buttons, input, new screens, saving data and publishing.",
+    "bn": "ধাপে ধাপে আসল app: screen, button, input, নতুন screen, ডেটা সেভ আর publish।"
+   },
+   "intro": {
+    "en": "You'll go from an empty project to an app on Google Play. Every lesson is short: one idea, then you write it yourself.",
+    "bn": "একদম খালি project থেকে শুরু করে Google Play পর্যন্ত যাবে। প্রতিটা পাঠ ছোট: একটা ধারণা, তারপর নিজে লিখে দেখা।"
+   },
+   "learn": [
+    {
+     "en": "How an Android project is organised",
+     "bn": "Android project কীভাবে সাজানো থাকে"
+    },
+    {
+     "en": "Put text, buttons and input boxes on screen",
+     "bn": "screen-এ লেখা, button আর লেখার ঘর বসানো"
+    },
+    {
+     "en": "Make the app react to taps",
+     "bn": "চাপলে app-কে কাজ করানো"
+    },
+    {
+     "en": "Open a second screen and send it data",
+     "bn": "দ্বিতীয় screen খোলা আর ডেটা পাঠানো"
+    },
+    {
+     "en": "Save data that stays after closing",
+     "bn": "বন্ধ করার পরেও ডেটা রেখে দেওয়া"
+    },
+    {
+     "en": "Build a signed release for Google Play",
+     "bn": "Google Play-এর জন্য signed release বানানো"
+    }
+   ],
+   "modules": [
+    {
+     "title": {
+      "en": "Getting started",
+      "bn": "শুরু করা"
+     },
+     "lessons": [
+      "ab-01",
+      "ab-02"
+     ]
+    },
+    {
+     "title": {
+      "en": "Building the screen",
+      "bn": "screen বানানো"
+     },
+     "lessons": [
+      "ab-03",
+      "ab-04",
+      "ab-05"
+     ]
+    },
+    {
+     "title": {
+      "en": "Messages and layouts",
+      "bn": "বার্তা আর সাজানো"
+     },
+     "lessons": [
+      "ab-06",
+      "ab-07"
+     ]
+    },
+    {
+     "title": {
+      "en": "Screens and data",
+      "bn": "screen আর ডেটা"
+     },
+     "lessons": [
+      "ab-08",
+      "ab-09"
+     ]
+    },
+    {
+     "title": {
+      "en": "Publishing",
+      "bn": "Publish করা"
+     },
+     "lessons": [
+      "ab-10"
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "id": "ab-01",
+     "minutes": 4,
+     "title": {
+      "en": "What's inside an Android app",
+      "bn": "Android app-এর ভেতরে কী থাকে"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "By the end you'll know the 4 parts every Android app has, and where to change what.",
+        "bn": "এই পাঠ শেষে তুমি জানবে প্রতিটা Android app-এর ৪টা অংশ কী, আর কোনটা বদলালে কী বদলায়।"
+       },
+       "preview": {
+        "title": "My App",
+        "items": [
+         {
+          "t": "text",
+          "v": "Hello World!",
+          "size": 20
+         }
+        ]
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "An app is one **folder** called a project. Everything is inside it.",
+        "bn": "একটা app মানে একটা **folder**, এর নাম project। সব কিছু এর ভেতরে থাকে।"
+       }
+      },
+      {
+       "t": "tree",
+       "text": {
+        "en": "Here's what a new project looks like. Tap any file to see what it's for.",
+        "bn": "নতুন project দেখতে এমন। কোন ফাইল কী কাজের, নিচে লেখা আছে।"
+       },
+       "files": [
+        "app/build.gradle.kts",
+        "app/src/main/AndroidManifest.xml",
+        "app/src/main/java/com/example/myapp/MainActivity.java",
+        "app/src/main/res/layout/activity_main.xml",
+        "app/src/main/res/values/strings.xml"
+       ],
+       "notes": {
+        "app/src/main/AndroidManifest.xml": {
+         "en": "Nameplate: the app's name and the list of screens",
+         "bn": "নামফলক: app-এর নাম আর সব screen-এর তালিকা"
+        },
+        "app/src/main/java/com/example/myapp/MainActivity.java": {
+         "en": "Brain: what happens when you tap, type, open",
+         "bn": "মগজ: চাপলে, লিখলে, খুললে কী হবে"
+        },
+        "app/src/main/res/layout/activity_main.xml": {
+         "en": "Look: how the screen is arranged",
+         "bn": "চেহারা: screen-এ কী কোথায় বসবে"
+        },
+        "app/src/main/res/values/strings.xml": {
+         "en": "All the app's texts in one place",
+         "bn": "app-এর সব লেখা এক জায়গায়"
+        },
+        "app/build.gradle.kts": {
+         "en": "Settings: version, minimum Android, libraries",
+         "bn": "settings: version, কোন Android থেকে চলবে, library"
+        }
+       }
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "You want to change the **colour of a text** on the screen. Which part do you open?",
+        "bn": "Screen-এ একটা **লেখার রঙ** বদলাতে চাও। কোন অংশ খুলবে?"
+       },
+       "a": [
+        {
+         "en": "res/layout",
+         "bn": "res/layout"
+        },
+        {
+         "en": "build.gradle",
+         "bn": "build.gradle"
+        },
+        {
+         "en": "AndroidManifest.xml",
+         "bn": "AndroidManifest.xml"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "How things look lives in the layout.",
+        "bn": "দেখতে কেমন, সেটা থাকে layout-এ।"
+       },
+       "wrong": [
+        null,
+        {
+         "en": "build.gradle is the building plan (versions, libraries), not the look.",
+         "bn": "build.gradle হলো নকশা (version, library), দেখতে কেমন সেটা না।"
+        },
+        {
+         "en": "The manifest only lists screens and the app name.",
+         "bn": "Manifest-এ শুধু screen-এর তালিকা আর app-এর নাম থাকে।"
+        }
+       ]
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Every app starts in one room: **MainActivity**. Its code is `MainActivity.java`, and its design is `activity_main.xml`.",
+        "bn": "প্রতিটা app একটা ঘর থেকে শুরু হয়: **MainActivity**। এর code থাকে `MainActivity.java`-তে, আর ডিজাইন থাকে `activity_main.xml`-এ।"
+       },
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "Fill in the folder where screen designs live.",
+        "bn": "screen-এর ডিজাইন যে folder-এ থাকে, সেটা লেখো।"
+       },
+       "code": "app/src/main/res/___/activity_main.xml",
+       "answers": [
+        "layout"
+       ],
+       "hint": {
+        "en": "It's the word for how things are arranged.",
+        "bn": "জিনিস কীভাবে সাজানো থাকে, সেই শব্দ।"
+       },
+       "mistakes": [
+        {
+         "p": "layouts",
+         "why": {
+          "en": "Almost! The folder name is singular: layout.",
+          "bn": "প্রায় হয়েছে! folder-এর নাম একবচন: layout।"
+         }
+        },
+        {
+         "p": "Layout",
+         "why": {
+          "en": "Folder names are all small letters: layout.",
+          "bn": "folder-এর নামে সব ছোট হাতের অক্ষর: layout।"
+         }
+        }
+       ],
+       "chips": [
+        "values",
+        "java",
+        "drawable"
+       ]
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "A new screen won't open and the app crashes. Which file probably forgot to list it?",
+        "bn": "নতুন একটা screen খুলছে না, app crash করছে। কোন ফাইলে সম্ভবত সেটার নাম লেখা হয়নি?"
+       },
+       "a": [
+        {
+         "en": "AndroidManifest.xml",
+         "bn": "AndroidManifest.xml"
+        },
+        {
+         "en": "strings.xml",
+         "bn": "strings.xml"
+        },
+        {
+         "en": "activity_main.xml",
+         "bn": "activity_main.xml"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "Every screen must be on the nameplate, the manifest.",
+        "bn": "প্রতিটা screen-এর নাম নামফলকে, মানে manifest-এ থাকতে হয়।"
+       }
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "An app can have more than one screen.",
+        "bn": "একটা app-এ একাধিক screen থাকতে পারে।"
+       },
+       "answer": true,
+       "why": {
+        "en": "Yes. Every screen is an Activity, and the manifest lists them all.",
+        "bn": "হ্যাঁ। প্রতিটা screen একটা Activity, আর manifest-এ সবগুলোর তালিকা থাকে।"
+       },
+       "level": "easy"
+      },
+      {
+       "t": "pickfile",
+       "q": {
+        "en": "Tap the file where the screen's **design** lives.",
+        "bn": "যে ফাইলে screen-এর **ডিজাইন** থাকে, সেটায় চাপো।"
+       },
+       "answer": "app/src/main/res/layout/activity_main.xml",
+       "why": {
+        "en": "activity_main.xml in res › layout holds the look of MainActivity.",
+        "bn": "res › layout-এর activity_main.xml-এ MainActivity-র চেহারা থাকে।"
+       },
+       "level": "easy",
+       "wrong": {
+        "app/src/main/java/com/example/myapp/MainActivity.java": {
+         "en": "That's the code: what happens. The look is in the layout.",
+         "bn": "ওটা code: কী হবে সেটা। চেহারা থাকে layout-এ।"
+        },
+        "app/src/main/AndroidManifest.xml": {
+         "en": "The manifest only lists screens.",
+         "bn": "manifest-এ শুধু screen-এর তালিকা থাকে।"
+        }
+       }
+      }
+     ],
+     "recap": [
+      {
+       "en": "Project = the whole app folder",
+       "bn": "Project = পুরো app-এর folder"
+      },
+      {
+       "en": "Manifest lists the screens, java decides what happens, layout decides the look",
+       "bn": "Manifest-এ screen-এর তালিকা, java ঠিক করে কী হবে, layout ঠিক করে দেখতে কেমন"
+      },
+      {
+       "en": "The first screen is MainActivity",
+       "bn": "প্রথম screen হলো MainActivity"
+      }
+     ]
+    },
+    {
+     "id": "ab-02",
+     "minutes": 5,
+     "title": {
+      "en": "Your first app: Hello World",
+      "bn": "প্রথম app: Hello World"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "Today you'll run your very first app on your own phone.",
+        "bn": "আজ তুমি নিজের phone-এ নিজের প্রথম app চালাবে।"
+       },
+       "preview": {
+        "title": "Hello World",
+        "items": [
+         {
+          "t": "text",
+          "v": "Hello World!",
+          "size": 22,
+          "bold": true
+         }
+        ]
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "When the app opens, Android goes into MainActivity and runs `onCreate()`. Think of it as: **\"what to do when the door opens\"**.",
+        "bn": "app খুললে Android MainActivity-তে ঢুকে `onCreate()` চালায়। এটাকে ভাবো: **\"দরজা খুললে কী করতে হবে\"**।"
+       },
+       "code": "@Override\nprotected void onCreate(Bundle savedInstanceState) {\n    super.onCreate(savedInstanceState);\n    setContentView(R.layout.activity_main);\n}",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "`setContentView()` hangs the design on the wall: it shows a layout file on the screen.",
+        "bn": "`setContentView()` দেয়ালে ছবি টাঙানোর মতো: একটা layout ফাইলকে screen-এ দেখায়।"
+       }
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "Which method shows a layout on the screen?",
+        "bn": "কোন method layout-কে screen-এ দেখায়?"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        ___(R.layout.activity_main);\n    }\n}",
+       "answers": [
+        "setContentView"
+       ],
+       "hint": {
+        "en": "set + Content + View",
+        "bn": "set + Content + View"
+       },
+       "mistakes": [
+        {
+         "p": "setcontentview",
+         "why": {
+          "en": "Java cares about capitals: setContentView.",
+          "bn": "Java-তে বড়-ছোট হাতের অক্ষর আলাদা: setContentView।"
+         }
+        },
+        {
+         "p": "setContent",
+         "why": {
+          "en": "setContent is for Compose. Here we use setContentView.",
+          "bn": "setContent হলো Compose-এর জন্য। এখানে লাগবে setContentView।"
+         }
+        }
+       ],
+       "chips": [
+        "setContent",
+        "findViewById",
+        "setText"
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "How does code find the file? Android gives every resource a name tag in a class called **R**. So `res/layout/activity_main.xml` becomes `R.layout.activity_main`.",
+        "bn": "code ফাইলটা খুঁজে পায় কীভাবে? Android প্রতিটা resource-কে **R** নামের class-এ একটা নামের ট্যাগ দেয়। তাই `res/layout/activity_main.xml` হয়ে যায় `R.layout.activity_main`।"
+       },
+       "file": "app/src/main/res/layout/activity_main.xml"
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "Fill in the layout's name tag.",
+        "bn": "layout-এর নামের ট্যাগটা লেখো।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        setContentView(R.layout.___);\n    }\n}",
+       "answers": [
+        "activity_main"
+       ],
+       "hint": {
+        "en": "The file is activity_main.xml, without the ending.",
+        "bn": "ফাইলটা activity_main.xml, শেষের অংশ ছাড়া।"
+       },
+       "mistakes": [
+        {
+         "p": "activity_main.xml",
+         "why": {
+          "en": "Leave out .xml. R only uses the name.",
+          "bn": ".xml বাদ দাও। R শুধু নামটা ব্যবহার করে।"
+         }
+        },
+        {
+         "p": "activitymain",
+         "why": {
+          "en": "Keep the underscore: activity_main.",
+          "bn": "মাঝের underscore রাখো: activity_main।"
+         }
+        }
+       ],
+       "chips": [
+        "activity_main.xml",
+        "MainActivity",
+        "main"
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "The layout has a TextView with the text **Hello World!**. What will the phone show?",
+        "bn": "layout-এ একটা TextView আছে, লেখা **Hello World!**। phone-এ কী দেখাবে?"
+       },
+       "a": [
+        {
+         "en": "Hello World! in the middle",
+         "bn": "মাঝখানে Hello World!"
+        },
+        {
+         "en": "A blank white screen",
+         "bn": "সাদা খালি screen"
+        },
+        {
+         "en": "The code itself",
+         "bn": "code-টাই"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "setContentView shows the layout, and the layout has that text.",
+        "bn": "setContentView layout দেখায়, আর layout-এ ওই লেখাটা আছে।"
+       },
+       "code": "setContentView(R.layout.activity_main);",
+       "lang": "java",
+       "wrong": [
+        null,
+        {
+         "en": "It would be blank only without setContentView.",
+         "bn": "setContentView না থাকলে তবেই খালি দেখাত।"
+        },
+        {
+         "en": "Users never see code, only the result.",
+         "bn": "ব্যবহারকারী কখনো code দেখে না, শুধু ফলাফল দেখে।"
+        }
+       ]
+      },
+      {
+       "t": "arrange",
+       "q": {
+        "en": "Put the lines of onCreate in the right order.",
+        "bn": "onCreate-এর লাইনগুলো ঠিক ক্রমে সাজাও।"
+       },
+       "lines": [
+        "@Override",
+        "protected void onCreate(Bundle b) {",
+        "    super.onCreate(b);",
+        "    setContentView(R.layout.activity_main);",
+        "}"
+       ],
+       "why": {
+        "en": "@Override sits on top, super.onCreate always runs first, then the layout is shown.",
+        "bn": "উপরে @Override, প্রথমে সবসময় super.onCreate, তারপর layout দেখানো।"
+       },
+       "hint": {
+        "en": "Start with @Override; the method opens with { and ends with }.",
+        "bn": "@Override দিয়ে শুরু; method { দিয়ে খোলে আর } দিয়ে শেষ হয়।"
+       },
+       "lang": "java",
+       "level": "medium",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "build",
+       "text": {
+        "en": "Press **Open in KODRIX**. Then tap the green **▶** at the top of the editor. The first build takes a few minutes; after that the APK opens from Downloads.",
+        "bn": "**Open in KODRIX** চাপো। তারপর editor-এর উপরের সবুজ **▶** চাপো। প্রথম build-এ কয়েক মিনিট লাগে, তারপর Downloads থেকে APK খুলবে।"
+       }
+      }
+     ],
+     "recap": [
+      {
+       "en": "onCreate() runs when the screen opens",
+       "bn": "screen খুললে onCreate() চলে"
+      },
+      {
+       "en": "setContentView() shows a layout",
+       "bn": "setContentView() একটা layout দেখায়"
+      },
+      {
+       "en": "R.layout.name points to res/layout/name.xml",
+       "bn": "R.layout.নাম মানে res/layout/নাম.xml"
+      }
+     ],
+     "try": {
+      "name": "HelloWorld",
+      "files": {}
+     }
+    },
+    {
+     "id": "ab-03",
+     "minutes": 6,
+     "title": {
+      "en": "TextView: putting text on screen",
+      "bn": "TextView: screen-এ লেখা দেখানো"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "You'll put a big coloured title on the screen and change it from code.",
+        "bn": "তুমি screen-এ একটা বড় রঙিন শিরোনাম বসাবে, আর code থেকে সেটা বদলাবে।"
+       },
+       "preview": {
+        "title": "TextView",
+        "items": [
+         {
+          "t": "text",
+          "v": "Hello from Java!",
+          "size": 26,
+          "bold": true,
+          "color": "cyan"
+         },
+         {
+          "t": "text",
+          "v": "Made with KODRIX",
+          "size": 14
+         }
+        ]
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "A **TextView** is a label you stick on the screen. In XML it looks like this:",
+        "bn": "**TextView** হলো screen-এ লাগানো একটা লেবেল। XML-এ দেখতে এরকম:"
+       },
+       "code": "<TextView\n    android:layout_width=\"wrap_content\"\n    android:layout_height=\"wrap_content\"\n    android:text=\"Hello!\" />",
+       "lang": "xml",
+       "preview": {
+        "title": "TextView",
+        "items": [
+         {
+          "t": "text",
+          "v": "Hello!",
+          "size": 16
+         }
+        ]
+       },
+       "file": "app/src/main/res/layout/activity_main.xml"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "`wrap_content` is a shirt that fits the body: as big as the text. `match_parent` is as wide as the whole room.",
+        "bn": "`wrap_content` হলো গায়ের মাপের জামা: লেখা যতটুকু, ততটুকু বড়। `match_parent` মানে পুরো ঘরের সমান চওড়া।"
+       }
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "Make the text 28 in the right unit for text.",
+        "bn": "লেখাটা 28 মাপের করো, লেখার জন্য সঠিক unit দিয়ে।"
+       },
+       "code": "<TextView\n    android:id=\"@+id/title\"\n    android:layout_width=\"wrap_content\"\n    android:layout_height=\"wrap_content\"\n    android:text=\"Hello!\"\n    android:textSize=\"28___\" />",
+       "answers": [
+        "sp"
+       ],
+       "hint": {
+        "en": "Two letters. It follows the user's font size setting.",
+        "bn": "দুই অক্ষর। এটা ব্যবহারকারীর font size setting মেনে চলে।"
+       },
+       "mistakes": [
+        {
+         "p": "dp",
+         "why": {
+          "en": "dp works, but for text use sp: it grows when the user picks bigger fonts.",
+          "bn": "dp চলে, কিন্তু লেখার জন্য sp ব্যবহার করো: ব্যবহারকারী বড় font বাছলে এটাও বড় হয়।"
+         }
+        },
+        {
+         "p": "px",
+         "why": {
+          "en": "px looks different on every phone. Use sp for text.",
+          "bn": "px প্রতিটা phone-এ আলাদা দেখায়। লেখার জন্য sp।"
+         }
+        }
+       ],
+       "result": {
+        "title": "TextView",
+        "items": [
+         {
+          "t": "text",
+          "v": "Hello!",
+          "size": 28,
+          "bold": true
+         }
+        ]
+       },
+       "chips": [
+        "dp",
+        "px"
+       ],
+       "file": "app/src/main/res/layout/activity_main.xml"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "To change it from code, give it a name with `android:id`, then find it with `findViewById`:",
+        "bn": "code থেকে বদলাতে চাইলে `android:id` দিয়ে একটা নাম দাও, তারপর `findViewById` দিয়ে খুঁজে নাও:"
+       },
+       "code": "<TextView android:id=\"@+id/title\" ... />\n\nTextView title = findViewById(R.id.title);",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "Find the TextView by its id.",
+        "bn": "id দিয়ে TextView-টা খুঁজে নাও।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        setContentView(R.layout.activity_main);\n        TextView title = ___(R.id.title);\n    }\n}",
+       "answers": [
+        "findViewById"
+       ],
+       "hint": {
+        "en": "find + View + ById",
+        "bn": "find + View + ById"
+       },
+       "mistakes": [
+        {
+         "p": "findViewByID",
+         "why": {
+          "en": "Only the I is big: findViewById.",
+          "bn": "শুধু I বড় হাতের: findViewById।"
+         }
+        },
+        {
+         "p": "findViewbyId",
+         "why": {
+          "en": "B is big too: findViewById.",
+          "bn": "B-ও বড় হাতের: findViewById।"
+         }
+        }
+       ],
+       "chips": [
+        "findViewByID",
+        "setContentView",
+        "getText"
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "write",
+       "kind": "line",
+       "prompt": {
+        "en": "Now change the title's text to **Hi!**",
+        "bn": "এবার title-এর লেখা বদলে **Hi!** করো।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        setContentView(R.layout.activity_main);\n        TextView title = findViewById(R.id.title);\n        ___\n    }\n}",
+       "answers": [
+        "title.setText(\"Hi!\");"
+       ],
+       "hint": {
+        "en": "Use setText with the text in quotes.",
+        "bn": "setText ব্যবহার করো, লেখাটা উদ্ধৃতিচিহ্নের ভেতরে।"
+       },
+       "mistakes": [
+        {
+         "p": "title.text",
+         "why": {
+          "en": "In Java we use the method setText(...).",
+          "bn": "Java-তে method লাগে: setText(...)।"
+         }
+        },
+        {
+         "p": "setText(Hi!)",
+         "why": {
+          "en": "Text needs quotes: \"Hi!\"",
+          "bn": "লেখার চারপাশে উদ্ধৃতিচিহ্ন লাগে: \"Hi!\""
+         }
+        },
+        {
+         "p": "Title.setText",
+         "why": {
+          "en": "The variable is title with a small t.",
+          "bn": "variable-এর নাম ছোট t দিয়ে: title।"
+         }
+        }
+       ],
+       "result": {
+        "title": "TextView",
+        "items": [
+         {
+          "t": "text",
+          "v": "Hi!",
+          "size": 26,
+          "bold": true,
+          "color": "cyan"
+         }
+        ]
+       },
+       "chips": [
+        ".text",
+        "Hi!"
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "The XML says **Hello**, and onCreate runs this. What shows?",
+        "bn": "XML-এ লেখা **Hello**, আর onCreate-এ এটা চলে। কী দেখাবে?"
+       },
+       "a": [
+        {
+         "en": "Bye",
+         "bn": "Bye"
+        },
+        {
+         "en": "Hello",
+         "bn": "Hello"
+        },
+        {
+         "en": "Hello Bye",
+         "bn": "Hello Bye"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "Code runs after the layout loads, so it replaces the text.",
+        "bn": "layout লোড হওয়ার পরে code চলে, তাই লেখাটা বদলে যায়।"
+       },
+       "code": "TextView title = findViewById(R.id.title);\ntitle.setText(\"Bye\");",
+       "lang": "java",
+       "wrong": [
+        null,
+        {
+         "en": "Hello is shown first, but setText replaces it right away.",
+         "bn": "প্রথমে Hello আসে, কিন্তু setText সাথে সাথে বদলে দেয়।"
+        },
+        {
+         "en": "setText replaces, it doesn't add.",
+         "bn": "setText বদলে দেয়, যোগ করে না।"
+        }
+       ]
+      },
+      {
+       "t": "finderror",
+       "q": {
+        "en": "One line has a mistake. Tap it.",
+        "bn": "একটা লাইনে ভুল আছে। সেটায় চাপো।"
+       },
+       "code": "TextView title = findViewById(R.id.title);\ntitle.setText(Hi!);",
+       "line": 1,
+       "fix": "title.setText(\"Hi!\");",
+       "why": {
+        "en": "Text must be inside quotes, or Java thinks Hi is a name.",
+        "bn": "লেখা উদ্ধৃতিচিহ্নের ভেতরে থাকতে হয়, নাহলে Java ভাবে Hi কোনো নাম।"
+       },
+       "hint": {
+        "en": "Look at the text inside setText.",
+        "bn": "setText-এর ভেতরের লেখাটা দেখো।"
+       },
+       "lang": "java",
+       "level": "medium",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "build",
+       "text": {
+        "en": "Press **Open in KODRIX** to open a ready project with this title. Change the text and colour, then run it.",
+        "bn": "**Open in KODRIX** চাপলে এই শিরোনামসহ একটা তৈরি project খুলবে। লেখা আর রঙ বদলে চালিয়ে দেখো।"
+       }
+      }
+     ],
+     "recap": [
+      {
+       "en": "TextView shows text",
+       "bn": "TextView লেখা দেখায়"
+      },
+      {
+       "en": "Text size uses sp",
+       "bn": "লেখার মাপে sp"
+      },
+      {
+       "en": "id + findViewById + setText changes it from code",
+       "bn": "id + findViewById + setText দিয়ে code থেকে বদলানো যায়"
+      }
+     ],
+     "try": {
+      "name": "TextViewDemo",
+      "files": {
+       "java/MainActivity.java": "package {{packageName}};\n\nimport android.os.Bundle;\nimport android.widget.TextView;\nimport androidx.appcompat.app.AppCompatActivity;\n\npublic class MainActivity extends AppCompatActivity {\n\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        super.onCreate(savedInstanceState);\n        setContentView(R.layout.activity_main);\n\n        TextView title = findViewById(R.id.title);\n        title.setText(\"Hello from Java!\");\n    }\n}\n",
+       "res/layout/activity_main.xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<LinearLayout xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    android:id=\"@+id/main\"\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"match_parent\"\n    android:orientation=\"vertical\"\n    android:gravity=\"center\"\n    android:padding=\"24dp\">\n\n    <TextView\n        android:id=\"@+id/title\"\n        android:layout_width=\"wrap_content\"\n        android:layout_height=\"wrap_content\"\n        android:text=\"Hello!\"\n        android:textSize=\"28sp\"\n        android:textStyle=\"bold\"\n        android:textColor=\"#00C8FF\" />\n\n    <TextView\n        android:id=\"@+id/subtitle\"\n        android:layout_width=\"wrap_content\"\n        android:layout_height=\"wrap_content\"\n        android:layout_marginTop=\"8dp\"\n        android:text=\"Made with KODRIX\"\n        android:textSize=\"16sp\" />\n\n</LinearLayout>\n"
+      }
+     }
+    },
+    {
+     "id": "ab-04",
+     "minutes": 7,
+     "title": {
+      "en": "Buttons: build a counter",
+      "bn": "Button: একটা counter বানাও"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "You'll build a counter: every tap on the button adds 1.",
+        "bn": "তুমি একটা counter বানাবে: Button চাপলেই ১ করে বাড়বে।"
+       },
+       "preview": {
+        "title": "Counter",
+        "items": [
+         {
+          "t": "text",
+          "v": "3",
+          "size": 52,
+          "bold": true
+         },
+         {
+          "t": "button",
+          "v": "Add 1"
+         }
+        ]
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "A **Button** is like a doorbell: nothing happens until someone presses it.",
+        "bn": "**Button** কলিং বেলের মতো: কেউ না চাপা পর্যন্ত কিছু হয় না।"
+       },
+       "code": "<Button\n    android:id=\"@+id/add\"\n    android:layout_width=\"wrap_content\"\n    android:layout_height=\"wrap_content\"\n    android:text=\"Add 1\" />",
+       "lang": "xml",
+       "preview": {
+        "title": "Counter",
+        "items": [
+         {
+          "t": "button",
+          "v": "Add 1"
+         }
+        ]
+       },
+       "file": "app/src/main/res/layout/activity_main.xml"
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "Which tag makes a button?",
+        "bn": "কোন tag দিয়ে Button বানানো হয়?"
+       },
+       "code": "<___\n    android:id=\"@+id/add\"\n    android:layout_width=\"wrap_content\"\n    android:layout_height=\"wrap_content\"\n    android:text=\"Add 1\" />",
+       "answers": [
+        "Button"
+       ],
+       "hint": {
+        "en": "Just the English word, with a capital B.",
+        "bn": "শুধু ইংরেজি শব্দটা, বড় হাতের B দিয়ে।"
+       },
+       "mistakes": [
+        {
+         "p": "button",
+         "why": {
+          "en": "XML tags start with a capital here: Button.",
+          "bn": "এখানে tag বড় হাতের অক্ষরে শুরু: Button।"
+         }
+        }
+       ],
+       "chips": [
+        "TextView",
+        "EditText",
+        "button"
+       ],
+       "file": "app/src/main/res/layout/activity_main.xml"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Now tell the bell what to do. `setOnClickListener` takes the code to run on every tap:",
+        "bn": "এবার বেলকে বলে দাও কী করতে হবে। `setOnClickListener`-এর ভেতরের code প্রতিবার চাপলে চলে:"
+       },
+       "code": "Button add = findViewById(R.id.add);\nadd.setOnClickListener(v -> {\n    // runs on every tap\n});",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "Make the button react to taps.",
+        "bn": "Button চাপলে যেন কাজ করে, সেটা লেখো।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    private int count = 0;\n\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        Button add = findViewById(R.id.add);\n        add.___(v -> {\n            count++;\n        });\n    }\n}",
+       "answers": [
+        "setOnClickListener"
+       ],
+       "hint": {
+        "en": "set + On + Click + Listener",
+        "bn": "set + On + Click + Listener"
+       },
+       "mistakes": [
+        {
+         "p": "setOnClick",
+         "why": {
+          "en": "Close! Add Listener at the end.",
+          "bn": "কাছাকাছি! শেষে Listener যোগ করো।"
+         }
+        },
+        {
+         "p": "onClick",
+         "why": {
+          "en": "onClick is the event. To attach it, use setOnClickListener.",
+          "bn": "onClick হলো ঘটনাটা। লাগাতে হয় setOnClickListener দিয়ে।"
+         }
+        }
+       ],
+       "chips": [
+        "onClick",
+        "setOnClick",
+        "setText"
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "`count++` means \"add 1 to count\". Keep `count` outside onCreate so it lives as long as the screen.",
+        "bn": "`count++` মানে \"count-এর সাথে ১ যোগ করো\"। `count`-কে onCreate-এর বাইরে রাখো, যাতে screen যতক্ষণ আছে ততক্ষণ মনে থাকে।"
+       },
+       "code": "private int count = 0;",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "count starts at 0. The user taps the button **3 times**. What does the screen show?",
+        "bn": "count শুরুতে 0। ব্যবহারকারী Button **৩ বার** চাপলো। screen-এ কী দেখাবে?"
+       },
+       "a": [
+        {
+         "en": "3",
+         "bn": "3"
+        },
+        {
+         "en": "1",
+         "bn": "1"
+        },
+        {
+         "en": "0",
+         "bn": "0"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "Each tap adds 1, then shows it: 1, 2, 3.",
+        "bn": "প্রতিবার ১ যোগ হয়ে দেখায়: 1, 2, 3।"
+       },
+       "code": "add.setOnClickListener(v -> {\n    count++;\n    countView.setText(String.valueOf(count));\n});",
+       "lang": "java",
+       "wrong": [
+        null,
+        {
+         "en": "That's after one tap. count keeps growing.",
+         "bn": "এটা এক চাপের পরের অবস্থা। count বাড়তেই থাকে।"
+        },
+        {
+         "en": "setText runs inside the listener, so the number updates.",
+         "bn": "setText listener-এর ভেতরে চলে, তাই সংখ্যা বদলায়।"
+        }
+       ]
+      },
+      {
+       "t": "write",
+       "kind": "line",
+       "prompt": {
+        "en": "Write the line that shows count in countView.",
+        "bn": "count-কে countView-এ দেখানোর লাইনটা লেখো।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    private int count = 0;\n\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        add.setOnClickListener(v -> {\n            count++;\n            ___\n        });\n    }\n}",
+       "answers": [
+        "countView.setText(String.valueOf(count));",
+        "countView.setText(\"\" + count);",
+        "countView.setText(Integer.toString(count));"
+       ],
+       "hint": {
+        "en": "setText needs text, so turn the number into text first.",
+        "bn": "setText-এ লেখা লাগে, তাই আগে সংখ্যাকে লেখায় বদলাও।"
+       },
+       "mistakes": [
+        {
+         "p": "setText(count)",
+         "why": {
+          "en": "That crashes! A number in setText is read as a resource id. Use String.valueOf(count).",
+          "bn": "এতে app crash করবে! setText-এ সংখ্যা দিলে সেটাকে resource id ধরে। String.valueOf(count) দাও।"
+         }
+        }
+       ],
+       "result": {
+        "title": "Counter",
+        "items": [
+         {
+          "t": "text",
+          "v": "1",
+          "size": 52,
+          "bold": true
+         },
+         {
+          "t": "button",
+          "v": "Add 1"
+         }
+        ]
+       },
+       "chips": [
+        "count",
+        "toString("
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "count++ adds 2 to count.",
+        "bn": "count++ দিয়ে count-এর সাথে 2 যোগ হয়।"
+       },
+       "answer": false,
+       "why": {
+        "en": "It adds 1. To add 2 you'd write count += 2.",
+        "bn": "এটা 1 যোগ করে। 2 যোগ করতে লিখতে হয় count += 2।"
+       },
+       "level": "easy"
+      },
+      {
+       "t": "finderror",
+       "q": {
+        "en": "This counter crashes on the first tap. Find the line.",
+        "bn": "এই counter প্রথম চাপেই crash করে। লাইনটা খুঁজে বের করো।"
+       },
+       "code": "add.setOnClickListener(v -> {\n    count++;\n    countView.setText(count);\n});",
+       "line": 2,
+       "fix": "    countView.setText(String.valueOf(count));",
+       "why": {
+        "en": "A number in setText is read as a resource id, and there's no resource 1. Turn it into text first.",
+        "bn": "setText-এ সংখ্যা দিলে সেটাকে resource id ধরে, আর 1 নামের কোনো resource নেই। আগে লেখায় বদলাও।"
+       },
+       "hint": {
+        "en": "Which line gives setText a number?",
+        "bn": "কোন লাইনে setText-কে সংখ্যা দেওয়া হচ্ছে?"
+       },
+       "lang": "java",
+       "level": "medium",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "build",
+       "text": {
+        "en": "Press **Open in KODRIX**: the full counter is ready. Run it and tap away. Can you add a **Reset** button?",
+        "bn": "**Open in KODRIX** চাপো: পুরো counter তৈরি আছে। চালিয়ে চাপতে থাকো। নিজে একটা **Reset** button যোগ করতে পারো?"
+       }
+      }
+     ],
+     "recap": [
+      {
+       "en": "Button + setOnClickListener runs code on tap",
+       "bn": "Button + setOnClickListener চাপলে code চালায়"
+      },
+      {
+       "en": "count++ adds one",
+       "bn": "count++ এক যোগ করে"
+      },
+      {
+       "en": "setText needs text: String.valueOf(number)",
+       "bn": "setText-এ লেখা লাগে: String.valueOf(সংখ্যা)"
+      }
+     ],
+     "try": {
+      "name": "CounterApp",
+      "files": {
+       "java/MainActivity.java": "package {{packageName}};\n\nimport android.os.Bundle;\nimport android.widget.Button;\nimport android.widget.TextView;\nimport androidx.appcompat.app.AppCompatActivity;\n\npublic class MainActivity extends AppCompatActivity {\n\n    private int count = 0;\n\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        super.onCreate(savedInstanceState);\n        setContentView(R.layout.activity_main);\n\n        TextView countView = findViewById(R.id.count);\n        Button add = findViewById(R.id.add);\n\n        add.setOnClickListener(v -> {\n            count++;\n            countView.setText(String.valueOf(count));\n        });\n    }\n}\n",
+       "res/layout/activity_main.xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<LinearLayout xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    android:id=\"@+id/main\"\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"match_parent\"\n    android:orientation=\"vertical\"\n    android:gravity=\"center\"\n    android:padding=\"24dp\">\n\n    <TextView\n        android:id=\"@+id/count\"\n        android:layout_width=\"wrap_content\"\n        android:layout_height=\"wrap_content\"\n        android:text=\"0\"\n        android:textSize=\"56sp\"\n        android:textStyle=\"bold\" />\n\n    <Button\n        android:id=\"@+id/add\"\n        android:layout_width=\"wrap_content\"\n        android:layout_height=\"wrap_content\"\n        android:layout_marginTop=\"16dp\"\n        android:text=\"Add 1\" />\n\n</LinearLayout>\n"
+      }
+     }
+    },
+    {
+     "id": "ab-05",
+     "minutes": 7,
+     "title": {
+      "en": "EditText: let the user type",
+      "bn": "EditText: ব্যবহারকারীকে লিখতে দাও"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "You'll make an app that asks for a name and says hello.",
+        "bn": "তুমি এমন app বানাবে যেটা নাম জিজ্ঞেস করে আর hello বলে।"
+       },
+       "preview": {
+        "title": "Greeting",
+        "items": [
+         {
+          "t": "input",
+          "v": "Rina",
+          "hint": "Your name"
+         },
+         {
+          "t": "button",
+          "v": "Say hello"
+         },
+         {
+          "t": "text",
+          "v": "Hello, Rina!",
+          "size": 20,
+          "bold": true
+         }
+        ]
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "An **EditText** is an empty box the user can type in. The grey help text inside is the **hint**; it disappears when typing starts.",
+        "bn": "**EditText** হলো একটা খালি ঘর, যেখানে ব্যবহারকারী লিখতে পারে। ভেতরের ধূসর সাহায্যকারী লেখা হলো **hint**, লেখা শুরু করলেই মুছে যায়।"
+       },
+       "code": "<EditText\n    android:id=\"@+id/name\"\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"wrap_content\"\n    android:hint=\"Your name\" />",
+       "lang": "xml",
+       "preview": {
+        "title": "Greeting",
+        "items": [
+         {
+          "t": "input",
+          "v": "",
+          "hint": "Your name"
+         }
+        ]
+       },
+       "file": "app/src/main/res/layout/activity_main.xml"
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "Show grey help text that disappears when typing.",
+        "bn": "এমন ধূসর লেখা দাও যেটা লেখা শুরু করলে মুছে যায়।"
+       },
+       "code": "<EditText\n    android:id=\"@+id/name\"\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"wrap_content\"\n    android:___=\"Your name\" />",
+       "answers": [
+        "hint"
+       ],
+       "hint": {
+        "en": "A 4-letter word meaning a small clue.",
+        "bn": "৪ অক্ষরের শব্দ, মানে ছোট্ট ইঙ্গিত।"
+       },
+       "mistakes": [
+        {
+         "p": "text",
+         "why": {
+          "en": "text puts real text in the box that the user must delete. hint goes away by itself.",
+          "bn": "text দিলে ঘরে আসল লেখা বসে যায়, ব্যবহারকারীকে মুছতে হয়। hint নিজেই চলে যায়।"
+         }
+        }
+       ],
+       "chips": [
+        "text",
+        "id",
+        "inputType"
+       ],
+       "file": "app/src/main/res/layout/activity_main.xml"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "To read what was typed: `getText()` gives the box's content, and `toString()` turns it into a normal String.",
+        "bn": "যা লেখা হয়েছে পড়তে: `getText()` ঘরের লেখাটা দেয়, আর `toString()` সেটাকে সাধারণ String বানায়।"
+       },
+       "code": "String text = name.getText().toString();",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "write",
+       "kind": "line",
+       "prompt": {
+        "en": "Read the EditText **name** into a String called **text**.",
+        "bn": "EditText **name** থেকে লেখাটা **text** নামের String-এ নাও।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        EditText name = findViewById(R.id.name);\n        ___\n    }\n}",
+       "answers": [
+        "String text = name.getText().toString();",
+        "String text = name.getText().toString().trim();"
+       ],
+       "hint": {
+        "en": "getText(), then toString().",
+        "bn": "আগে getText(), তারপর toString()।"
+       },
+       "mistakes": [
+        {
+         "p": "name.getText();",
+         "why": {
+          "en": "getText() alone isn't a String. Add .toString().",
+          "bn": "শুধু getText() String না। শেষে .toString() যোগ করো।"
+         }
+        },
+        {
+         "p": "name.text",
+         "why": {
+          "en": "In Java use getText().",
+          "bn": "Java-তে getText() লাগে।"
+         }
+        }
+       ],
+       "chips": [
+        "text",
+        ".setText("
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "The user typed **\"  Rina  \"** with spaces. What shows?",
+        "bn": "ব্যবহারকারী space সহ লিখলো **\"  Rina  \"**। কী দেখাবে?"
+       },
+       "a": [
+        {
+         "en": "Hello, Rina!",
+         "bn": "Hello, Rina!"
+        },
+        {
+         "en": "Hello,   Rina  !",
+         "bn": "Hello,   Rina  !"
+        },
+        {
+         "en": "Hello, !",
+         "bn": "Hello, !"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "trim() removes spaces at both ends.",
+        "bn": "trim() দুই পাশের space মুছে দেয়।"
+       },
+       "code": "String text = name.getText().toString().trim();\nresult.setText(\"Hello, \" + text + \"!\");",
+       "lang": "java",
+       "wrong": [
+        null,
+        {
+         "en": "That would happen without trim().",
+         "bn": "trim() না থাকলে এমন হতো।"
+        },
+        {
+         "en": "The name is there, only spaces are removed.",
+         "bn": "নাম আছে, শুধু space মুছেছে।"
+        }
+       ]
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "If the box is empty, tell the user instead of greeting nobody:",
+        "bn": "ঘর খালি থাকলে কাউকে hello না বলে ব্যবহারকারীকে জানিয়ে দাও:"
+       },
+       "code": "if (text.isEmpty()) {\n    name.setError(\"Please write your name\");\n} else {\n    result.setText(\"Hello, \" + text + \"!\");\n}",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "The user must delete the hint before typing.",
+        "bn": "লেখার আগে ব্যবহারকারীকে hint মুছতে হয়।"
+       },
+       "answer": false,
+       "why": {
+        "en": "The hint disappears by itself as soon as typing starts.",
+        "bn": "লেখা শুরু করলেই hint নিজে থেকে মুছে যায়।"
+       },
+       "level": "easy"
+      },
+      {
+       "t": "arrange",
+       "q": {
+        "en": "Arrange the code that greets the user.",
+        "bn": "ব্যবহারকারীকে hello বলার code সাজাও।"
+       },
+       "lines": [
+        "String text = name.getText().toString().trim();",
+        "if (text.isEmpty()) {",
+        "    name.setError(\"Please write your name\");",
+        "} else {",
+        "    result.setText(\"Hello, \" + text + \"!\");",
+        "}"
+       ],
+       "why": {
+        "en": "First read the text, then check it, then greet.",
+        "bn": "আগে লেখা পড়ো, তারপর যাচাই, তারপর hello।"
+       },
+       "hint": {
+        "en": "Reading the text comes first.",
+        "bn": "লেখা পড়াটা সবার আগে।"
+       },
+       "lang": "java",
+       "level": "hard",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "build",
+       "text": {
+        "en": "Press **Open in KODRIX** for the full greeting app. Try pressing the button with an empty box.",
+        "bn": "**Open in KODRIX** চাপলে পুরো greeting app খুলবে। ঘর খালি রেখে button চেপে দেখো কী হয়।"
+       }
+      }
+     ],
+     "recap": [
+      {
+       "en": "EditText = a box to type in; hint = grey help",
+       "bn": "EditText = লেখার ঘর; hint = ধূসর সাহায্যকারী লেখা"
+      },
+      {
+       "en": "getText().toString() reads it; trim() cleans spaces",
+       "bn": "getText().toString() দিয়ে পড়া; trim() space মোছে"
+      },
+      {
+       "en": "Check isEmpty() before using it",
+       "bn": "ব্যবহারের আগে isEmpty() দেখে নাও"
+      }
+     ],
+     "try": {
+      "name": "GreetingApp",
+      "files": {
+       "java/MainActivity.java": "package {{packageName}};\n\nimport android.os.Bundle;\nimport android.widget.Button;\nimport android.widget.EditText;\nimport android.widget.TextView;\nimport androidx.appcompat.app.AppCompatActivity;\n\npublic class MainActivity extends AppCompatActivity {\n\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        super.onCreate(savedInstanceState);\n        setContentView(R.layout.activity_main);\n\n        EditText name = findViewById(R.id.name);\n        Button greet = findViewById(R.id.greet);\n        TextView result = findViewById(R.id.result);\n\n        greet.setOnClickListener(v -> {\n            String text = name.getText().toString().trim();\n            if (text.isEmpty()) {\n                name.setError(\"Please write your name\");\n            } else {\n                result.setText(\"Hello, \" + text + \"!\");\n            }\n        });\n    }\n}\n",
+       "res/layout/activity_main.xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<LinearLayout xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    android:id=\"@+id/main\"\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"match_parent\"\n    android:orientation=\"vertical\"\n    android:gravity=\"center\"\n    android:padding=\"24dp\">\n\n    <EditText\n        android:id=\"@+id/name\"\n        android:layout_width=\"match_parent\"\n        android:layout_height=\"wrap_content\"\n        android:hint=\"Your name\"\n        android:inputType=\"textPersonName\" />\n\n    <Button\n        android:id=\"@+id/greet\"\n        android:layout_width=\"wrap_content\"\n        android:layout_height=\"wrap_content\"\n        android:layout_marginTop=\"12dp\"\n        android:text=\"Say hello\" />\n\n    <TextView\n        android:id=\"@+id/result\"\n        android:layout_width=\"wrap_content\"\n        android:layout_height=\"wrap_content\"\n        android:layout_marginTop=\"20dp\"\n        android:textSize=\"22sp\" />\n\n</LinearLayout>\n"
+      }
+     }
+    },
+    {
+     "id": "ab-06",
+     "minutes": 5,
+     "title": {
+      "en": "Toast and Logcat: talking to people",
+      "bn": "Toast আর Logcat: কথা বলা"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "You'll show a quick message to the user, and a secret one only you can see.",
+        "bn": "তুমি ব্যবহারকারীকে একটা ছোট বার্তা দেখাবে, আর একটা গোপন বার্তা যেটা শুধু তুমি দেখবে।"
+       },
+       "preview": {
+        "title": "Toast",
+        "items": [
+         {
+          "t": "button",
+          "v": "Save"
+         }
+        ],
+        "toast": "Saved!"
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "A **Toast** is a small bubble that pops up at the bottom for a moment, like \"Saved!\".",
+        "bn": "**Toast** হলো ছোট একটা বুদবুদ, অল্প সময়ের জন্য নিচে ভেসে ওঠে, যেমন \"Saved!\"।"
+       },
+       "code": "Toast.makeText(this, \"Saved!\", Toast.LENGTH_SHORT).show();",
+       "lang": "java",
+       "preview": {
+        "title": "Toast",
+        "items": [
+         {
+          "t": "button",
+          "v": "Save"
+         }
+        ],
+        "toast": "Saved!"
+       },
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "What happens with this code?",
+        "bn": "এই code চালালে কী হবে?"
+       },
+       "a": [
+        {
+         "en": "Nothing appears",
+         "bn": "কিছুই দেখায় না"
+        },
+        {
+         "en": "Saved! appears",
+         "bn": "Saved! দেখায়"
+        },
+        {
+         "en": "The app crashes",
+         "bn": "app crash করে"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "makeText only makes the bubble. show() is what shows it.",
+        "bn": "makeText শুধু বুদবুদ বানায়। দেখায় show()।"
+       },
+       "code": "Toast.makeText(this, \"Saved!\", Toast.LENGTH_SHORT);",
+       "lang": "java",
+       "wrong": [
+        null,
+        {
+         "en": "Look at the end: .show() is missing.",
+         "bn": "শেষে দেখো: .show() নেই।"
+        },
+        {
+         "en": "No crash, it's just never shown.",
+         "bn": "crash হয় না, শুধু দেখানো হয় না।"
+        }
+       ]
+      },
+      {
+       "t": "write",
+       "kind": "line",
+       "prompt": {
+        "en": "Show a short Toast that says **Hello!**",
+        "bn": "**Hello!** লেখা একটা ছোট Toast দেখাও।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        Button button = findViewById(R.id.save);\n        button.setOnClickListener(v -> {\n            ___\n        });\n    }\n}",
+       "answers": [
+        "Toast.makeText(this, \"Hello!\", Toast.LENGTH_SHORT).show();",
+        "Toast.makeText(MainActivity.this, \"Hello!\", Toast.LENGTH_SHORT).show();",
+        "Toast.makeText(getApplicationContext(), \"Hello!\", Toast.LENGTH_SHORT).show();"
+       ],
+       "hint": {
+        "en": "Toast.makeText(this, text, Toast.LENGTH_SHORT) and .show() at the end.",
+        "bn": "Toast.makeText(this, লেখা, Toast.LENGTH_SHORT) আর শেষে .show()।"
+       },
+       "mistakes": [
+        {
+         "p": ",LENGTH_SHORT",
+         "why": {
+          "en": "Write Toast.LENGTH_SHORT, not just LENGTH_SHORT.",
+          "bn": "শুধু LENGTH_SHORT না, লেখো Toast.LENGTH_SHORT।"
+         }
+        },
+        {
+         "p": "toast.makeText",
+         "why": {
+          "en": "Toast starts with a capital T.",
+          "bn": "Toast বড় হাতের T দিয়ে শুরু।"
+         }
+        }
+       ],
+       "result": {
+        "title": "Toast",
+        "items": [
+         {
+          "t": "button",
+          "v": "Save"
+         }
+        ],
+        "toast": "Hello!"
+       },
+       "chips": [
+        "LENGTH_LONG",
+        "Log"
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "**Logcat** is your diary. `Log.d()` writes a note only developers see. Open **Tools → Logcat** to read it while the app runs.",
+        "bn": "**Logcat** হলো তোমার ডায়েরি। `Log.d()` এমন নোট লেখে যা শুধু developer দেখে। app চলার সময় **Tools → Logcat** খুলে পড়ো।"
+       },
+       "code": "Log.d(\"App\", \"Button tapped\");",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "write",
+       "kind": "line",
+       "prompt": {
+        "en": "Write a Logcat note with tag **\"App\"** and text **\"Started\"**.",
+        "bn": "tag **\"App\"** আর লেখা **\"Started\"** দিয়ে একটা Logcat নোট লেখো।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        setContentView(R.layout.activity_main);\n        ___\n    }\n}",
+       "answers": [
+        "Log.d(\"App\", \"Started\");"
+       ],
+       "hint": {
+        "en": "Log.d(tag, message)",
+        "bn": "Log.d(tag, বার্তা)"
+       },
+       "mistakes": [
+        {
+         "p": "log.d",
+         "why": {
+          "en": "Log starts with a capital L.",
+          "bn": "Log বড় হাতের L দিয়ে শুরু।"
+         }
+        }
+       ],
+       "chips": [
+        ".e(",
+        "Toast"
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "Which one does the **user** see?",
+        "bn": "কোনটা **ব্যবহারকারী** দেখে?"
+       },
+       "a": [
+        {
+         "en": "Toast",
+         "bn": "Toast"
+        },
+        {
+         "en": "Log.d",
+         "bn": "Log.d"
+        },
+        {
+         "en": "Both",
+         "bn": "দুটোই"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "Toast is for users; Logcat is your private diary.",
+        "bn": "Toast ব্যবহারকারীর জন্য; Logcat তোমার নিজের ডায়েরি।"
+       }
+      },
+      {
+       "t": "finderror",
+       "q": {
+        "en": "Nothing pops up when this runs. Find the line.",
+        "bn": "এটা চালালে কিছুই ভেসে ওঠে না। লাইনটা খুঁজো।"
+       },
+       "code": "button.setOnClickListener(v -> {\n    Toast.makeText(this, \"Saved!\", Toast.LENGTH_SHORT);\n});",
+       "line": 1,
+       "fix": "    Toast.makeText(this, \"Saved!\", Toast.LENGTH_SHORT).show();",
+       "why": {
+        "en": "makeText only makes the Toast. Without .show() it never appears.",
+        "bn": "makeText শুধু Toast বানায়। .show() ছাড়া এটা দেখায় না।"
+       },
+       "hint": {
+        "en": "Something is missing at the end of a line.",
+        "bn": "একটা লাইনের শেষে কিছু একটা নেই।"
+       },
+       "lang": "java",
+       "level": "easy",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "build",
+       "text": {
+        "en": "Press **Open in KODRIX**: every tap shows a Toast and writes to Logcat. Open Tools → Logcat and watch.",
+        "bn": "**Open in KODRIX** চাপো: প্রতিবার চাপলে Toast দেখাবে আর Logcat-এ লিখবে। Tools → Logcat খুলে দেখো।"
+       }
+      }
+     ],
+     "recap": [
+      {
+       "en": "Toast = a quick bubble for the user; don't forget .show()",
+       "bn": "Toast = ব্যবহারকারীর জন্য ছোট বুদবুদ; .show() ভুলবে না"
+      },
+      {
+       "en": "Log.d = a note only you see in Logcat",
+       "bn": "Log.d = Logcat-এ শুধু তোমার দেখার নোট"
+      }
+     ],
+     "try": {
+      "name": "ToastDemo",
+      "files": {
+       "java/MainActivity.java": "package {{packageName}};\n\nimport android.os.Bundle;\nimport android.util.Log;\nimport android.widget.Button;\nimport android.widget.Toast;\nimport androidx.appcompat.app.AppCompatActivity;\n\npublic class MainActivity extends AppCompatActivity {\n\n    private int taps = 0;\n\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        super.onCreate(savedInstanceState);\n        setContentView(R.layout.activity_main);\n\n        Button button = findViewById(R.id.toast);\n        button.setOnClickListener(v -> {\n            taps++;\n            Toast.makeText(this, \"Tapped \" + taps + \" times\", Toast.LENGTH_SHORT).show();\n            Log.d(\"Lesson\", \"Button tapped: \" + taps);\n        });\n    }\n}\n",
+       "res/layout/activity_main.xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<LinearLayout xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    android:id=\"@+id/main\"\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"match_parent\"\n    android:orientation=\"vertical\"\n    android:gravity=\"center\"\n    android:padding=\"24dp\">\n\n    <Button\n        android:id=\"@+id/toast\"\n        android:layout_width=\"wrap_content\"\n        android:layout_height=\"wrap_content\"\n        android:text=\"Show a Toast\" />\n\n</LinearLayout>\n"
+      }
+     }
+    },
+    {
+     "id": "ab-07",
+     "minutes": 6,
+     "title": {
+      "en": "LinearLayout: arranging things",
+      "bn": "LinearLayout: জিনিস সাজানো"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "You'll put two buttons side by side, each taking half the width.",
+        "bn": "তুমি দুটো button পাশাপাশি বসাবে, প্রতিটা অর্ধেক জায়গা নেবে।"
+       },
+       "preview": {
+        "title": "Layout",
+        "items": [
+         {
+          "t": "text",
+          "v": "Choose one",
+          "size": 18,
+          "bold": true
+         },
+         {
+          "t": "row",
+          "items": [
+           {
+            "t": "button",
+            "v": "Yes",
+            "weight": 1
+           },
+           {
+            "t": "button",
+            "v": "No",
+            "weight": 1
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "A **LinearLayout** is a shelf: it puts things in a line. `vertical` stacks them top to bottom, `horizontal` puts them side by side.",
+        "bn": "**LinearLayout** হলো একটা তাক: জিনিসগুলো এক লাইনে রাখে। `vertical` হলে উপর থেকে নিচে, `horizontal` হলে পাশাপাশি।"
+       },
+       "preview": {
+        "title": "Layout",
+        "items": [
+         {
+          "t": "button",
+          "v": "Yes"
+         },
+         {
+          "t": "button",
+          "v": "No"
+         }
+        ]
+       },
+       "file": "app/src/main/res/layout/activity_main.xml"
+      },
+      {
+       "t": "write",
+       "kind": "line",
+       "prompt": {
+        "en": "Write the attribute that puts children **side by side**.",
+        "bn": "ভেতরের জিনিসগুলো **পাশাপাশি** রাখার attribute-টা লেখো।"
+       },
+       "code": "<LinearLayout\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"wrap_content\"\n    ___>\n\n    <Button android:text=\"Yes\" ... />\n    <Button android:text=\"No\" ... />\n</LinearLayout>",
+       "answers": [
+        "android:orientation=\"horizontal\""
+       ],
+       "hint": {
+        "en": "android:orientation=\"...\"",
+        "bn": "android:orientation=\"...\""
+       },
+       "mistakes": [
+        {
+         "p": "vertical",
+         "why": {
+          "en": "vertical stacks them. Side by side is horizontal.",
+          "bn": "vertical উপর-নিচে সাজায়। পাশাপাশি হলো horizontal।"
+         }
+        },
+        {
+         "p": "orientation=horizontal",
+         "why": {
+          "en": "Values need quotes: \"horizontal\".",
+          "bn": "মান উদ্ধৃতিচিহ্নের ভেতরে: \"horizontal\"।"
+         }
+        }
+       ],
+       "result": {
+        "title": "Layout",
+        "items": [
+         {
+          "t": "row",
+          "items": [
+           {
+            "t": "button",
+            "v": "Yes"
+           },
+           {
+            "t": "button",
+            "v": "No"
+           }
+          ]
+         }
+        ]
+       },
+       "chips": [
+        "\"vertical\"",
+        "android:gravity"
+       ],
+       "file": "app/src/main/res/layout/activity_main.xml"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "To share the width equally, think of a pizza: give each child `layout_width=\"0dp\"` and `layout_weight=\"1\"`. Equal weights, equal slices.",
+        "bn": "জায়গা সমান ভাগ করতে pizza-র কথা ভাবো: প্রতিটাকে `layout_width=\"0dp\"` আর `layout_weight=\"1\"` দাও। সমান weight, সমান টুকরো।"
+       }
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "What width lets weight share the space?",
+        "bn": "weight জায়গা ভাগ করবে, তাই width কত হবে?"
+       },
+       "code": "<Button\n    android:layout_width=\"___\"\n    android:layout_height=\"wrap_content\"\n    android:layout_weight=\"1\"\n    android:text=\"Yes\" />",
+       "answers": [
+        "0dp"
+       ],
+       "hint": {
+        "en": "A zero size, with its unit.",
+        "bn": "শূন্য মাপ, unit সহ।"
+       },
+       "mistakes": [
+        {
+         "p": "0",
+         "why": {
+          "en": "Add the unit: 0dp.",
+          "bn": "unit যোগ করো: 0dp।"
+         }
+        },
+        {
+         "p": "wrap_content",
+         "why": {
+          "en": "With wrap_content the text size decides. 0dp lets weight decide.",
+          "bn": "wrap_content দিলে লেখার মাপ ঠিক করে। 0dp দিলে weight ঠিক করে।"
+         }
+        }
+       ],
+       "result": {
+        "title": "Layout",
+        "items": [
+         {
+          "t": "row",
+          "items": [
+           {
+            "t": "button",
+            "v": "Yes",
+            "weight": 1
+           },
+           {
+            "t": "button",
+            "v": "No",
+            "weight": 1
+           }
+          ]
+         }
+        ]
+       },
+       "chips": [
+        "0",
+        "wrap_content",
+        "match_parent"
+       ],
+       "file": "app/src/main/res/layout/activity_main.xml"
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "Yes has weight **2**, No has weight **1**. How much does Yes get?",
+        "bn": "Yes-এর weight **2**, No-এর weight **1**। Yes কতটা জায়গা পাবে?"
+       },
+       "a": [
+        {
+         "en": "Two thirds",
+         "bn": "তিন ভাগের দুই ভাগ"
+        },
+        {
+         "en": "Half",
+         "bn": "অর্ধেক"
+        },
+        {
+         "en": "All of it",
+         "bn": "পুরোটা"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "2 + 1 = 3 slices; Yes gets 2 of them.",
+        "bn": "2 + 1 = 3 টুকরো; Yes পায় 2 টুকরো।"
+       },
+       "wrong": [
+        null,
+        {
+         "en": "Half is only when weights are equal.",
+         "bn": "অর্ধেক হয় শুধু weight সমান হলে।"
+        },
+        {
+         "en": "No still gets its 1 slice.",
+         "bn": "No-ও তার ১ টুকরো পায়।"
+        }
+       ]
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "**padding** is the cushion inside a box, around its text. **margin** is the gap outside, between boxes.",
+        "bn": "**padding** হলো বাক্সের ভেতরের কুশন, লেখার চারপাশে। **margin** হলো বাইরের ফাঁক, এক বাক্স থেকে আরেক বাক্সের দূরত্ব।"
+       }
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "You want a gap **between** Yes and No. What do you add?",
+        "bn": "Yes আর No-এর **মাঝে** ফাঁক চাও। কী যোগ করবে?"
+       },
+       "a": [
+        {
+         "en": "margin",
+         "bn": "margin"
+        },
+        {
+         "en": "padding",
+         "bn": "padding"
+        },
+        {
+         "en": "weight",
+         "bn": "weight"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "Space between boxes is margin.",
+        "bn": "বাক্সের মাঝের জায়গা হলো margin।"
+       },
+       "wrong": [
+        null,
+        {
+         "en": "padding makes the button fatter inside, not apart.",
+         "bn": "padding button-কে ভেতর থেকে মোটা করে, দূরে সরায় না।"
+        },
+        {
+         "en": "weight shares width, it adds no gap.",
+         "bn": "weight জায়গা ভাগ করে, ফাঁক দেয় না।"
+        }
+       ]
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "margin is the space inside a view, around its text.",
+        "bn": "margin হলো view-এর ভেতরে, লেখার চারপাশের জায়গা।"
+       },
+       "answer": false,
+       "why": {
+        "en": "That's padding. margin is the space outside, between views.",
+        "bn": "ওটা padding। margin হলো বাইরের জায়গা, view-গুলোর মাঝে।"
+       },
+       "level": "easy"
+      },
+      {
+       "t": "pickfile",
+       "q": {
+        "en": "Where do you write a LinearLayout?",
+        "bn": "LinearLayout কোন ফাইলে লেখো?"
+       },
+       "answer": "app/src/main/res/layout/activity_main.xml",
+       "why": {
+        "en": "Layouts are XML files in res › layout.",
+        "bn": "layout হলো res › layout-এর XML ফাইল।"
+       },
+       "level": "easy",
+       "wrong": {
+        "app/src/main/java/com/example/myapp/MainActivity.java": {
+         "en": "Java decides what happens; the arrangement is in the layout.",
+         "bn": "Java ঠিক করে কী হবে; সাজানো থাকে layout-এ।"
+        }
+       }
+      },
+      {
+       "t": "build",
+       "text": {
+        "en": "Press **Open in KODRIX**, open the layout and switch to **Preview**. Change the weights and watch it update.",
+        "bn": "**Open in KODRIX** চাপো, layout খুলে **Preview**-তে যাও। weight বদলে দেখো সাথে সাথে কেমন বদলায়।"
+       }
+      }
+     ],
+     "recap": [
+      {
+       "en": "LinearLayout: vertical or horizontal",
+       "bn": "LinearLayout: vertical বা horizontal"
+      },
+      {
+       "en": "0dp + weight shares the space",
+       "bn": "0dp + weight জায়গা ভাগ করে"
+      },
+      {
+       "en": "padding inside, margin outside",
+       "bn": "padding ভেতরে, margin বাইরে"
+      }
+     ],
+     "try": {
+      "name": "LayoutDemo",
+      "files": {
+       "res/layout/activity_main.xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<LinearLayout xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    android:id=\"@+id/main\"\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"match_parent\"\n    android:orientation=\"vertical\"\n    android:padding=\"24dp\">\n\n    <TextView\n        android:layout_width=\"match_parent\"\n        android:layout_height=\"wrap_content\"\n        android:text=\"Choose one\"\n        android:textSize=\"20sp\"\n        android:textStyle=\"bold\"\n        android:layout_marginBottom=\"16dp\" />\n\n    <LinearLayout\n        android:layout_width=\"match_parent\"\n        android:layout_height=\"wrap_content\"\n        android:orientation=\"horizontal\">\n\n        <Button\n            android:layout_width=\"0dp\"\n            android:layout_height=\"wrap_content\"\n            android:layout_weight=\"1\"\n            android:layout_marginEnd=\"8dp\"\n            android:text=\"Yes\" />\n\n        <Button\n            android:layout_width=\"0dp\"\n            android:layout_height=\"wrap_content\"\n            android:layout_weight=\"1\"\n            android:text=\"No\" />\n    </LinearLayout>\n\n</LinearLayout>\n"
+      }
+     }
+    },
+    {
+     "id": "ab-08",
+     "minutes": 8,
+     "title": {
+      "en": "A second screen: Activity and Intent",
+      "bn": "দ্বিতীয় screen: Activity আর Intent"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "You'll open a second screen and send it a message.",
+        "bn": "তুমি একটা দ্বিতীয় screen খুলবে আর সেখানে একটা বার্তা পাঠাবে।"
+       },
+       "preview": {
+        "title": "TwoScreens",
+        "items": [
+         {
+          "t": "input",
+          "v": "Hi!",
+          "hint": "Write a message"
+         },
+         {
+          "t": "button",
+          "v": "Open next screen"
+         }
+        ]
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Each screen is a room called an **Activity**. To go to another room you send an **Intent**: a letter saying \"please open this room\".",
+        "bn": "প্রতিটা screen একটা ঘর, নাম **Activity**। অন্য ঘরে যেতে একটা **Intent** পাঠাতে হয়: একটা চিঠি, যাতে লেখা \"এই ঘরটা খোলো\"।"
+       },
+       "code": "Intent intent = new Intent(this, SecondActivity.class);\nstartActivity(intent);",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "write",
+       "kind": "lines",
+       "prompt": {
+        "en": "Write the two lines that open **SecondActivity**.",
+        "bn": "**SecondActivity** খোলার দুই লাইন লেখো।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        Button send = findViewById(R.id.send);\n        send.setOnClickListener(v -> {\n            ___\n        });\n    }\n}",
+       "answers": [
+        "Intent intent = new Intent(this, SecondActivity.class);\nstartActivity(intent);",
+        "Intent intent = new Intent(MainActivity.this, SecondActivity.class);\nstartActivity(intent);",
+        "Intent i = new Intent(this, SecondActivity.class);\nstartActivity(i);",
+        "startActivity(new Intent(this, SecondActivity.class));"
+       ],
+       "hint": {
+        "en": "First the letter (new Intent), then send it (startActivity).",
+        "bn": "আগে চিঠি (new Intent), তারপর পাঠাও (startActivity)।"
+       },
+       "mistakes": [
+        {
+         "p": "SecondActivity)",
+         "why": {
+          "en": "Add .class after the name: SecondActivity.class",
+          "bn": "নামের পরে .class লাগে: SecondActivity.class"
+         }
+        },
+        {
+         "p": "intent.start",
+         "why": {
+          "en": "You don't start the letter, you send it: startActivity(intent).",
+          "bn": "চিঠি নিজে চলে না, পাঠাতে হয়: startActivity(intent)।"
+         }
+        }
+       ],
+       "chips": [
+        "MainActivity",
+        "startService("
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Want to send something along? Put it in the envelope with `putExtra`. The other room takes it out with `getStringExtra`.",
+        "bn": "সাথে কিছু পাঠাতে চাও? `putExtra` দিয়ে খামে ভরে দাও। অন্য ঘর `getStringExtra` দিয়ে বের করে নেয়।"
+       },
+       "code": "// first screen\nintent.putExtra(\"message\", \"Hi!\");\n\n// second screen\nString message = getIntent().getStringExtra(\"message\");",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "Put the text into the envelope.",
+        "bn": "লেখাটা খামে ভরে দাও।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        Intent intent = new Intent(this, SecondActivity.class);\n        intent.___(\"message\", text);\n        startActivity(intent);\n    }\n}",
+       "answers": [
+        "putExtra"
+       ],
+       "hint": {
+        "en": "put + Extra",
+        "bn": "put + Extra"
+       },
+       "mistakes": [
+        {
+         "p": "putString",
+         "why": {
+          "en": "That's for SharedPreferences. For an Intent it's putExtra.",
+          "bn": "ওটা SharedPreferences-এর। Intent-এ লাগে putExtra।"
+         }
+        }
+       ],
+       "chips": [
+        "putString",
+        "getStringExtra",
+        "put"
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "write",
+       "kind": "line",
+       "prompt": {
+        "en": "On the second screen, read **\"message\"** into a String called **message**.",
+        "bn": "দ্বিতীয় screen-এ **\"message\"**-টা **message** নামের String-এ পড়ো।"
+       },
+       "code": "public class SecondActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        setContentView(R.layout.activity_second);\n        ___\n    }\n}",
+       "answers": [
+        "String message = getIntent().getStringExtra(\"message\");"
+       ],
+       "hint": {
+        "en": "getIntent() gives the letter; getStringExtra(key) takes the text out.",
+        "bn": "getIntent() চিঠিটা দেয়; getStringExtra(key) লেখাটা বের করে।"
+       },
+       "mistakes": [
+        {
+         "p": "getExtra(",
+         "why": {
+          "en": "Say what kind: getStringExtra.",
+          "bn": "কী ধরনের সেটা বলো: getStringExtra।"
+         }
+        },
+        {
+         "p": "intent.getStringExtra",
+         "why": {
+          "en": "On this screen, get the letter with getIntent() first.",
+          "bn": "এই screen-এ আগে getIntent() দিয়ে চিঠিটা নাও।"
+         }
+        }
+       ],
+       "chips": [
+        ".getExtra(",
+        "intent"
+       ],
+       "file": "app/src/main/java/com/example/myapp/SecondActivity.java"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "One rule: every room must be on the nameplate. Add the new Activity to **AndroidManifest.xml**:",
+        "bn": "একটা নিয়ম: প্রতিটা ঘরের নাম নামফলকে থাকতে হবে। নতুন Activity-টা **AndroidManifest.xml**-এ যোগ করো:"
+       },
+       "code": "<activity android:name=\".SecondActivity\" />",
+       "lang": "xml",
+       "file": "app/src/main/AndroidManifest.xml"
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "You forgot that manifest line and tap the button. What happens?",
+        "bn": "manifest-এর ওই লাইনটা ভুলে গেছো, তারপর button চাপলে। কী হবে?"
+       },
+       "a": [
+        {
+         "en": "The app crashes",
+         "bn": "app crash করে"
+        },
+        {
+         "en": "The screen opens anyway",
+         "bn": "তবুও screen খোলে"
+        },
+        {
+         "en": "Nothing happens",
+         "bn": "কিছুই হয় না"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "Android refuses to open a room that isn't on the nameplate.",
+        "bn": "নামফলকে নেই এমন ঘর Android খুলতে দেয় না।"
+       },
+       "wrong": [
+        null,
+        {
+         "en": "Android checks the manifest every time.",
+         "bn": "Android প্রতিবার manifest দেখে নেয়।"
+        },
+        {
+         "en": "It isn't silent: it crashes with ActivityNotFoundException.",
+         "bn": "চুপচাপ থাকে না: ActivityNotFoundException দিয়ে crash করে।"
+        }
+       ]
+      },
+      {
+       "t": "pickfile",
+       "q": {
+        "en": "You made SecondActivity. Which file must you add it to, or the app crashes?",
+        "bn": "তুমি SecondActivity বানিয়েছো। কোন ফাইলে এর নাম লিখতে হবে, নাহলে app crash করবে?"
+       },
+       "answer": "app/src/main/AndroidManifest.xml",
+       "why": {
+        "en": "Every Activity must be listed in AndroidManifest.xml.",
+        "bn": "প্রতিটা Activity-র নাম AndroidManifest.xml-এ থাকতে হয়।"
+       },
+       "level": "easy",
+       "files": [
+        "app/src/main/AndroidManifest.xml",
+        "app/src/main/java/com/example/myapp/MainActivity.java",
+        "app/src/main/java/com/example/myapp/SecondActivity.java",
+        "app/src/main/res/layout/activity_main.xml",
+        "app/src/main/res/layout/activity_second.xml",
+        "app/build.gradle.kts"
+       ],
+       "wrong": {
+        "app/src/main/java/com/example/myapp/SecondActivity.java": {
+         "en": "That's the screen itself. Android finds it through the manifest.",
+         "bn": "ওটা screen-টা নিজেই। Android এটাকে খুঁজে পায় manifest দিয়ে।"
+        },
+        "app/build.gradle.kts": {
+         "en": "Gradle is for settings and libraries, not screens.",
+         "bn": "Gradle settings আর library-র জন্য, screen-এর জন্য না।"
+        }
+       }
+      },
+      {
+       "t": "arrange",
+       "q": {
+        "en": "Arrange the lines that send a message to the second screen.",
+        "bn": "দ্বিতীয় screen-এ বার্তা পাঠানোর লাইনগুলো সাজাও।"
+       },
+       "lines": [
+        "Intent intent = new Intent(this, SecondActivity.class);",
+        "intent.putExtra(\"message\", text);",
+        "startActivity(intent);"
+       ],
+       "why": {
+        "en": "Write the letter, put the message in, then send it.",
+        "bn": "চিঠি লেখো, বার্তা ভরো, তারপর পাঠাও।"
+       },
+       "hint": {
+        "en": "You can't put something in a letter that doesn't exist yet.",
+        "bn": "যে চিঠি এখনো বানানো হয়নি, তাতে কিছু ভরা যায় না।"
+       },
+       "lang": "java",
+       "level": "medium",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "build",
+       "text": {
+        "en": "Press **Open in KODRIX** for both screens, ready. Tip: in KODRIX, long-press the package folder → **New Empty Activity** writes the manifest line for you.",
+        "bn": "**Open in KODRIX** চাপলে দুটো screen-ই তৈরি পাবে। টিপ: KODRIX-এ package folder-এ long-press → **New Empty Activity** চাপলে manifest-এর লাইন নিজেই লিখে দেয়।"
+       }
+      }
+     ],
+     "recap": [
+      {
+       "en": "Activity = a screen; Intent = the letter that opens it",
+       "bn": "Activity = একটা screen; Intent = যে চিঠি সেটা খোলে"
+      },
+      {
+       "en": "putExtra sends data, getStringExtra reads it",
+       "bn": "putExtra দিয়ে পাঠানো, getStringExtra দিয়ে পড়া"
+      },
+      {
+       "en": "Every Activity must be in the manifest",
+       "bn": "প্রতিটা Activity manifest-এ থাকতে হবে"
+      }
+     ],
+     "try": {
+      "name": "TwoScreens",
+      "files": {
+       "java/MainActivity.java": "package {{packageName}};\n\nimport android.content.Intent;\nimport android.os.Bundle;\nimport android.widget.Button;\nimport android.widget.EditText;\nimport androidx.appcompat.app.AppCompatActivity;\n\npublic class MainActivity extends AppCompatActivity {\n\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        super.onCreate(savedInstanceState);\n        setContentView(R.layout.activity_main);\n\n        EditText message = findViewById(R.id.message);\n        Button send = findViewById(R.id.send);\n\n        send.setOnClickListener(v -> {\n            Intent intent = new Intent(this, SecondActivity.class);\n            intent.putExtra(\"message\", message.getText().toString());\n            startActivity(intent);\n        });\n    }\n}\n",
+       "java/SecondActivity.java": "package {{packageName}};\n\nimport android.os.Bundle;\nimport android.widget.TextView;\nimport androidx.appcompat.app.AppCompatActivity;\n\npublic class SecondActivity extends AppCompatActivity {\n\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        super.onCreate(savedInstanceState);\n        setContentView(R.layout.activity_second);\n\n        String message = getIntent().getStringExtra(\"message\");\n        TextView received = findViewById(R.id.received);\n        received.setText(\"You wrote: \" + message);\n    }\n}\n",
+       "res/layout/activity_main.xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<LinearLayout xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    android:id=\"@+id/main\"\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"match_parent\"\n    android:orientation=\"vertical\"\n    android:gravity=\"center\"\n    android:padding=\"24dp\">\n\n    <EditText\n        android:id=\"@+id/message\"\n        android:layout_width=\"match_parent\"\n        android:layout_height=\"wrap_content\"\n        android:hint=\"Write a message\" />\n\n    <Button\n        android:id=\"@+id/send\"\n        android:layout_width=\"wrap_content\"\n        android:layout_height=\"wrap_content\"\n        android:layout_marginTop=\"12dp\"\n        android:text=\"Open next screen\" />\n\n</LinearLayout>\n",
+       "res/layout/activity_second.xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<LinearLayout xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    android:id=\"@+id/main\"\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"match_parent\"\n    android:orientation=\"vertical\"\n    android:gravity=\"center\"\n    android:padding=\"24dp\">\n\n    <TextView\n        android:id=\"@+id/received\"\n        android:layout_width=\"wrap_content\"\n        android:layout_height=\"wrap_content\"\n        android:textSize=\"22sp\" />\n\n</LinearLayout>\n",
+       "AndroidManifest.xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    xmlns:tools=\"http://schemas.android.com/tools\">\n\n    <application\n        android:allowBackup=\"true\"\n        android:dataExtractionRules=\"@xml/data_extraction_rules\"\n        android:fullBackupContent=\"@xml/backup_rules\"\n        android:icon=\"@mipmap/ic_launcher\"\n        android:label=\"@string/app_name\"\n        android:roundIcon=\"@mipmap/ic_launcher_round\"\n        android:supportsRtl=\"true\"\n        android:theme=\"@style/Theme.App\">\n        <activity\n            android:name=\".MainActivity\"\n            android:exported=\"true\"\n            android:label=\"@string/app_name\"\n            android:windowSoftInputMode=\"adjustResize\">\n            <intent-filter>\n                <action android:name=\"android.intent.action.MAIN\" />\n\n                <category android:name=\"android.intent.category.LAUNCHER\" />\n            </intent-filter>\n        </activity>\n        <activity android:name=\".SecondActivity\" />\n    </application>\n\n</manifest>\n"
+      }
+     }
+    },
+    {
+     "id": "ab-09",
+     "minutes": 7,
+     "title": {
+      "en": "Remembering data: SharedPreferences",
+      "bn": "ডেটা মনে রাখা: SharedPreferences"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "Your counter will remember its number, even after the app is closed.",
+        "bn": "তোমার counter app বন্ধ করার পরেও সংখ্যাটা মনে রাখবে।"
+       },
+       "preview": {
+        "title": "SavedCounter",
+        "items": [
+         {
+          "t": "text",
+          "v": "12",
+          "size": 52,
+          "bold": true
+         },
+         {
+          "t": "button",
+          "v": "Add 1"
+         }
+        ]
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Variables forget everything when the app closes, like writing on your hand. **SharedPreferences** is a small notebook that stays.",
+        "bn": "app বন্ধ হলে variable সব ভুলে যায়, হাতে লেখার মতো। **SharedPreferences** হলো একটা ছোট খাতা, যেটা থেকে যায়।"
+       },
+       "code": "SharedPreferences prefs = getSharedPreferences(\"counter\", MODE_PRIVATE);",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Every value has a **key**, like a label on a page. Read it with a default for when nothing is written yet:",
+        "bn": "প্রতিটা মানের একটা **key** থাকে, খাতার পাতার লেবেলের মতো। পড়ার সময় একটা default দাও, যদি এখনো কিছু লেখা না থাকে:"
+       },
+       "code": "int count = prefs.getInt(\"count\", 0);",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "The app opens for the **first time ever**. What is count?",
+        "bn": "app **একদম প্রথমবার** খুললো। count কত?"
+       },
+       "a": [
+        {
+         "en": "0",
+         "bn": "0"
+        },
+        {
+         "en": "null",
+         "bn": "null"
+        },
+        {
+         "en": "It crashes",
+         "bn": "crash করে"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "Nothing is saved yet, so the default (0) comes back.",
+        "bn": "এখনো কিছু সেভ নেই, তাই default (0) ফেরত আসে।"
+       },
+       "code": "int count = prefs.getInt(\"count\", 0);",
+       "lang": "java",
+       "wrong": [
+        null,
+        {
+         "en": "int can't be null; that's why we give a default.",
+         "bn": "int null হতে পারে না; এজন্যই default দিই।"
+        },
+        {
+         "en": "No crash: the default is used.",
+         "bn": "crash হয় না: default ব্যবহার হয়।"
+        }
+       ]
+      },
+      {
+       "t": "write",
+       "kind": "line",
+       "prompt": {
+        "en": "Read the int **\"count\"** (default 0) into **count**.",
+        "bn": "int **\"count\"** (default 0) পড়ে **count**-এ রাখো।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        SharedPreferences prefs = getSharedPreferences(\"counter\", MODE_PRIVATE);\n        ___\n    }\n}",
+       "answers": [
+        "int count = prefs.getInt(\"count\", 0);",
+        "count = prefs.getInt(\"count\", 0);"
+       ],
+       "hint": {
+        "en": "getInt(key, default)",
+        "bn": "getInt(key, default)"
+       },
+       "mistakes": [
+        {
+         "p": "getInt(\"count\")",
+         "why": {
+          "en": "Add the default: getInt(\"count\", 0).",
+          "bn": "default যোগ করো: getInt(\"count\", 0)।"
+         }
+        }
+       ],
+       "chips": [
+        ".getString(",
+        "1"
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "To write: open the notebook with `edit()`, write with `putInt`, and close it with `apply()`.",
+        "bn": "লিখতে হলে: `edit()` দিয়ে খাতা খোলো, `putInt` দিয়ে লেখো, আর `apply()` দিয়ে বন্ধ করো।"
+       },
+       "code": "prefs.edit().putInt(\"count\", count).apply();",
+       "lang": "java",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "write",
+       "kind": "line",
+       "prompt": {
+        "en": "Save **count** under the key **\"count\"**.",
+        "bn": "**count**-কে **\"count\"** key-তে সেভ করো।"
+       },
+       "code": "public class MainActivity extends AppCompatActivity {\n    @Override\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        add.setOnClickListener(v -> {\n            count++;\n            ___\n        });\n    }\n}",
+       "answers": [
+        "prefs.edit().putInt(\"count\", count).apply();",
+        "prefs.edit().putInt(\"count\", count).commit();"
+       ],
+       "hint": {
+        "en": "edit(), putInt(key, value), apply()",
+        "bn": "edit(), putInt(key, মান), apply()"
+       },
+       "mistakes": [
+        {
+         "p": "re:putInt\\(\"count\",count\\)$",
+         "why": {
+          "en": "Almost: without apply() at the end nothing is saved.",
+          "bn": "প্রায়: শেষে apply() না দিলে কিছুই সেভ হয় না।"
+         }
+        },
+        {
+         "p": "prefs.putInt",
+         "why": {
+          "en": "Open the notebook first: prefs.edit().putInt(...)",
+          "bn": "আগে খাতা খোলো: prefs.edit().putInt(...)"
+         }
+        }
+       ],
+       "chips": [
+        ".save(",
+        ".putString("
+       ],
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "You want to keep **1000 notes** with titles and dates. Is SharedPreferences right?",
+        "bn": "শিরোনাম আর তারিখসহ **১০০০টা নোট** রাখতে চাও। SharedPreferences কি ঠিক?"
+       },
+       "a": [
+        {
+         "en": "No, use a database (Room)",
+         "bn": "না, database (Room) ব্যবহার করো"
+        },
+        {
+         "en": "Yes, it's perfect",
+         "bn": "হ্যাঁ, একদম ঠিক"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "SharedPreferences is for small things like settings and counters.",
+        "bn": "SharedPreferences ছোট জিনিসের জন্য, যেমন settings আর counter।"
+       }
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "getInt(\"count\", 0) gives 0 when nothing is saved yet.",
+        "bn": "কিছু সেভ না থাকলে getInt(\"count\", 0) দেয় 0।"
+       },
+       "answer": true,
+       "why": {
+        "en": "The second value is the default.",
+        "bn": "দ্বিতীয় মানটাই default।"
+       },
+       "level": "easy"
+      },
+      {
+       "t": "finderror",
+       "q": {
+        "en": "The number is gone after restarting. Find the line.",
+        "bn": "app আবার খুললে সংখ্যাটা হারিয়ে যায়। লাইনটা খুঁজো।"
+       },
+       "code": "add.setOnClickListener(v -> {\n    count++;\n    prefs.edit().putInt(\"count\", count);\n});",
+       "line": 2,
+       "fix": "    prefs.edit().putInt(\"count\", count).apply();",
+       "why": {
+        "en": "Without apply() the change is never written to the notebook.",
+        "bn": "apply() ছাড়া পরিবর্তনটা খাতায় লেখাই হয় না।"
+       },
+       "hint": {
+        "en": "How does a change get saved?",
+        "bn": "পরিবর্তন সেভ হয় কীভাবে?"
+       },
+       "lang": "java",
+       "level": "medium",
+       "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "build",
+       "text": {
+        "en": "Press **Open in KODRIX**. Tap a few times, close the app completely, open it again: the number is still there.",
+        "bn": "**Open in KODRIX** চাপো। কয়েকবার চাপো, app পুরো বন্ধ করো, আবার খোলো: সংখ্যাটা রয়ে গেছে।"
+       }
+      }
+     ],
+     "recap": [
+      {
+       "en": "SharedPreferences = a small notebook that stays",
+       "bn": "SharedPreferences = একটা ছোট খাতা, যেটা থেকে যায়"
+      },
+      {
+       "en": "getInt(key, default) reads",
+       "bn": "getInt(key, default) দিয়ে পড়া"
+      },
+      {
+       "en": "edit().putInt(...).apply() saves",
+       "bn": "edit().putInt(...).apply() দিয়ে সেভ"
+      }
+     ],
+     "try": {
+      "name": "SavedCounter",
+      "files": {
+       "java/MainActivity.java": "package {{packageName}};\n\nimport android.content.SharedPreferences;\nimport android.os.Bundle;\nimport android.widget.Button;\nimport android.widget.TextView;\nimport androidx.appcompat.app.AppCompatActivity;\n\npublic class MainActivity extends AppCompatActivity {\n\n    private int count;\n    private SharedPreferences prefs;\n\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        super.onCreate(savedInstanceState);\n        setContentView(R.layout.activity_main);\n\n        prefs = getSharedPreferences(\"counter\", MODE_PRIVATE);\n        count = prefs.getInt(\"count\", 0);\n\n        TextView countView = findViewById(R.id.count);\n        Button add = findViewById(R.id.add);\n        countView.setText(String.valueOf(count));\n\n        add.setOnClickListener(v -> {\n            count++;\n            countView.setText(String.valueOf(count));\n            prefs.edit().putInt(\"count\", count).apply();\n        });\n    }\n}\n",
+       "res/layout/activity_main.xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<LinearLayout xmlns:android=\"http://schemas.android.com/apk/res/android\"\n    android:id=\"@+id/main\"\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"match_parent\"\n    android:orientation=\"vertical\"\n    android:gravity=\"center\"\n    android:padding=\"24dp\">\n\n    <TextView\n        android:id=\"@+id/count\"\n        android:layout_width=\"wrap_content\"\n        android:layout_height=\"wrap_content\"\n        android:text=\"0\"\n        android:textSize=\"56sp\"\n        android:textStyle=\"bold\" />\n\n    <Button\n        android:id=\"@+id/add\"\n        android:layout_width=\"wrap_content\"\n        android:layout_height=\"wrap_content\"\n        android:layout_marginTop=\"16dp\"\n        android:text=\"Add 1\" />\n\n</LinearLayout>\n"
+      }
+     }
+    },
+    {
+     "id": "ab-10",
+     "minutes": 6,
+     "title": {
+      "en": "Sharing your app: release and Google Play",
+      "bn": "app সবার কাছে: release আর Google Play"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "You'll learn the 4 steps to put your app on Google Play.",
+        "bn": "তুমি app Google Play-তে তোলার ৪টা ধাপ শিখবে।"
+       },
+       "preview": null
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "A **debug** build is your practice copy. A **release** build is the real one, **signed** with your own key, like a signature on a cheque.",
+        "bn": "**debug** build হলো অনুশীলনের কপি। **release** build হলো আসলটা, তোমার নিজের key দিয়ে **sign** করা, চেকে সই করার মতো।"
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Make your key once: **Tools → Signing key → Create signing key**. Keep the password safe and back up the file.",
+        "bn": "key একবারই বানাও: **Tools → Signing key → Create signing key**। password নিরাপদে রাখো আর ফাইলের backup রাখো।"
+       }
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "You lose your signing key. What happens?",
+        "bn": "তোমার signing key হারিয়ে গেলো। কী হবে?"
+       },
+       "a": [
+        {
+         "en": "You can't update the same app easily",
+         "bn": "একই app সহজে আর update করা যাবে না"
+        },
+        {
+         "en": "Nothing, make a new one",
+         "bn": "কিছুই না, নতুন বানালেই হবে"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "Updates must be signed with the same key, so guard it well.",
+        "bn": "update-এ একই key দিয়ে sign করতে হয়, তাই এটা যত্ন করে রাখো।"
+       },
+       "wrong": [
+        null,
+        {
+         "en": "A new key means Play sees a different app. Always keep a backup.",
+         "bn": "নতুন key মানে Play-এর কাছে আলাদা app। সবসময় backup রাখো।"
+        }
+       ]
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Every upload needs a bigger `versionCode` than the last. **Plugins → Version Bumper** does it in one tap.",
+        "bn": "প্রতিবার upload-এ আগের চেয়ে বড় `versionCode` লাগে। **Plugins → Version Bumper** এক চাপেই করে দেয়।"
+       },
+       "code": "versionCode = 3\nversionName = \"1.0.2\"",
+       "lang": "kotlin",
+       "file": "app/build.gradle.kts"
+      },
+      {
+       "t": "write",
+       "kind": "line",
+       "prompt": {
+        "en": "The last upload had versionCode 3. Write the next one.",
+        "bn": "আগের upload-এ versionCode ছিল 3। পরেরটা লেখো।"
+       },
+       "code": "defaultConfig {\n    applicationId = \"com.example.myapp\"\n    minSdk = 24\n    ___\n    versionName = \"1.0.3\"\n}",
+       "answers": [
+        "versionCode = 4"
+       ],
+       "hint": {
+        "en": "One more than 3.",
+        "bn": "3-এর চেয়ে এক বেশি।"
+       },
+       "mistakes": [
+        {
+         "p": "versionCode = 3",
+         "why": {
+          "en": "Same number is refused. It must grow.",
+          "bn": "একই সংখ্যা Play নেয় না। বাড়াতে হবে।"
+         }
+        },
+        {
+         "p": "versionCode = \"4\"",
+         "why": {
+          "en": "versionCode is a number, no quotes.",
+          "bn": "versionCode একটা সংখ্যা, উদ্ধৃতিচিহ্ন লাগবে না।"
+         }
+        }
+       ],
+       "chips": [
+        "3",
+        "versionName"
+       ],
+       "file": "app/build.gradle.kts"
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "**Release APK** is for sending to friends directly. Google Play wants a **Release AAB** (app bundle) and makes small APKs for every phone.",
+        "bn": "**Release APK** সরাসরি বন্ধুদের পাঠানোর জন্য। Google Play চায় **Release AAB** (app bundle), আর সেখান থেকে প্রতিটা phone-এর জন্য ছোট APK বানায়।"
+       }
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "Google Play wants a Release ___ file.",
+        "bn": "Google Play চায় একটা Release ___ ফাইল।"
+       },
+       "code": "Release ___",
+       "answers": [
+        "AAB",
+        "aab"
+       ],
+       "hint": {
+        "en": "Android App Bundle: three letters.",
+        "bn": "Android App Bundle: তিন অক্ষর।"
+       },
+       "mistakes": [
+        {
+         "p": "APK",
+         "why": {
+          "en": "APK is for sharing directly. Play wants the bundle: AAB.",
+          "bn": "APK সরাসরি দেওয়ার জন্য। Play চায় bundle: AAB।"
+         }
+        }
+       ],
+       "chips": [
+        "APK",
+        "ZIP"
+       ]
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "You can upload the same versionCode to Google Play twice.",
+        "bn": "একই versionCode দুইবার Google Play-তে upload করা যায়।"
+       },
+       "answer": false,
+       "why": {
+        "en": "Play refuses it. Every upload needs a bigger versionCode.",
+        "bn": "Play এটা নেয় না। প্রতিবার আরও বড় versionCode লাগে।"
+       },
+       "level": "easy"
+      },
+      {
+       "t": "pickfile",
+       "q": {
+        "en": "Tap the file where versionCode lives.",
+        "bn": "versionCode যে ফাইলে থাকে, সেটায় চাপো।"
+       },
+       "answer": "app/build.gradle.kts",
+       "why": {
+        "en": "versionCode is in the module's build.gradle.kts, under Gradle Scripts.",
+        "bn": "versionCode থাকে module-এর build.gradle.kts-এ, Gradle Scripts-এর নিচে।"
+       },
+       "level": "easy",
+       "wrong": {
+        "app/src/main/AndroidManifest.xml": {
+         "en": "Older projects had it there; now it's in build.gradle.kts.",
+         "bn": "পুরনো project-এ ওখানে থাকত; এখন থাকে build.gradle.kts-এ।"
+        }
+       }
+      },
+      {
+       "t": "build",
+       "text": {
+        "en": "Before uploading, run **Plugins → Play Store Checker**. It finds common problems before Google does.",
+        "bn": "upload-এর আগে **Plugins → Play Store Checker** চালাও। Google-এর আগেই সাধারণ সমস্যাগুলো খুঁজে দেবে।"
+       }
+      }
+     ],
+     "recap": [
+      {
+       "en": "Release builds are signed with your key; back it up",
+       "bn": "release build তোমার key দিয়ে sign হয়; backup রাখো"
+      },
+      {
+       "en": "versionCode must grow every upload",
+       "bn": "প্রতিবার upload-এ versionCode বাড়াতে হবে"
+      },
+      {
+       "en": "Play wants an AAB",
+       "bn": "Play চায় AAB"
+      }
+     ]
+    }
+   ],
+   "planned": [
+    {
+     "en": "Permissions",
+     "bn": "Permission"
+    },
+    {
+     "en": "Using APIs",
+     "bn": "API ব্যবহার"
+    },
+    {
+     "en": "App lifecycle",
+     "bn": "App lifecycle"
+    }
+   ]
+  },
+  {
+   "id": "xml-ui",
+   "icon": "xml",
+   "levelNo": 1,
+   "language": "XML",
+   "level": {
+    "en": "Beginner",
+    "bn": "শুরুর স্তর"
+   },
+   "title": {
+    "en": "XML UI Design",
+    "bn": "XML UI Design"
+   },
+   "desc": {
+    "en": "Design screens with layouts, text, buttons, images and lists.",
+    "bn": "layout, লেখা, button, ছবি আর list দিয়ে screen ডিজাইন।"
+   },
+   "lessons": [],
+   "planned": [
+    {
+     "en": "XML fundamentals",
+     "bn": "XML-এর মূল কথা"
+    },
+    {
+     "en": "Layouts",
+     "bn": "Layout"
+    },
+    {
+     "en": "TextView",
+     "bn": "TextView"
+    },
+    {
+     "en": "EditText",
+     "bn": "EditText"
+    },
+    {
+     "en": "Button",
+     "bn": "Button"
+    },
+    {
+     "en": "ImageView",
+     "bn": "ImageView"
+    },
+    {
+     "en": "RecyclerView",
+     "bn": "RecyclerView"
+    },
+    {
+     "en": "Custom UI",
+     "bn": "Custom UI"
+    },
+    {
+     "en": "Material components",
+     "bn": "Material component"
+    }
+   ]
+  },
+  {
+   "id": "kodrix",
+   "icon": "kodrix",
+   "levelNo": 1,
+   "language": "KODRIX",
+   "level": {
+    "en": "Beginner",
+    "bn": "শুরুর স্তর"
+   },
+   "title": {
+    "en": "How to Use KODRIX",
+    "bn": "KODRIX কীভাবে ব্যবহার করবে"
+   },
+   "desc": {
+    "en": "Projects, the editor, building APK/AAB, GitHub and publishing, all on your phone.",
+    "bn": "project, editor, APK/AAB build, GitHub আর publish, সব phone-এ।"
+   },
+   "lessons": [],
+   "planned": [
+    {
+     "en": "Introduction to KODRIX",
+     "bn": "KODRIX পরিচিতি"
+    },
+    {
+     "en": "Your first project",
+     "bn": "প্রথম project"
+    },
+    {
+     "en": "The project explorer",
+     "bn": "Project explorer"
+    },
+    {
+     "en": "Code editor",
+     "bn": "Code editor"
+    },
+    {
+     "en": "Java and Kotlin",
+     "bn": "Java আর Kotlin"
+    },
+    {
+     "en": "XML editor",
+     "bn": "XML editor"
+    },
+    {
+     "en": "Library manager",
+     "bn": "Library manager"
+    },
+    {
+     "en": "Icon picker",
+     "bn": "Icon picker"
+    },
+    {
+     "en": "Build APK",
+     "bn": "APK build"
+    },
+    {
+     "en": "Build AAB",
+     "bn": "AAB build"
+    },
+    {
+     "en": "APK analyzer",
+     "bn": "APK analyzer"
+    },
+    {
+     "en": "Import and export",
+     "bn": "Import আর export"
+    },
+    {
+     "en": "GitHub integration",
+     "bn": "GitHub integration"
+    },
+    {
+     "en": "Explore publishing",
+     "bn": "Explore-এ publish"
+    },
+    {
+     "en": "Useful tools and settings",
+     "bn": "দরকারি tool আর settings"
+    }
+   ]
+  }
+ ]
+}
