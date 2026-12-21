@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "courses": [
   {
    "id": "java",
@@ -5217,8 +5217,8 @@
      ],
      "recap": [
       {
-       "en": "class Dog(val name: String) — constructor in the header",
-       "bn": "class Dog(val name: String) — header-এই constructor"
+       "en": "class Dog(val name: String): constructor in the header",
+       "bn": "class Dog(val name: String): header-এই constructor"
       },
       {
        "en": "No new: just Dog(...)",
