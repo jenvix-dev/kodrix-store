@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "courses": [
   {
    "id": "java",
@@ -1541,8 +1541,8 @@
       {
        "t": "finderror",
        "q": {
-        "en": "This won't build. Find the line.",
-        "bn": "এটা build হবে না। লাইনটা খুঁজো।"
+        "en": "new Cat(\"Tom\") won't work: Cat has no real constructor. Find the line.",
+        "bn": "new Cat(\"Tom\") কাজ করবে না: Cat-এর আসল constructor নেই। লাইনটা খুঁজো।"
        },
        "code": "class Cat {\n    String name;\n    void Cat(String name) {\n        this.name = name;\n    }\n}",
        "line": 2,
@@ -2362,7 +2362,7 @@
        },
        "code": "String typed = \"ten\";\nint n = Integer.parseInt(typed);\nSystem.out.println(n);",
        "line": 1,
-       "fix": "// \"ten\" isn't digits: check it, or wrap in try/catch",
+       "fix": "int n = typed.matches(\"\\\\d+\") ? Integer.parseInt(typed) : 0;",
        "why": {
         "en": "parseInt throws NumberFormatException for text that isn't a number.",
         "bn": "সংখ্যা না এমন লেখায় parseInt NumberFormatException ছুড়ে দেয়।"
@@ -3095,16 +3095,6 @@
        }
       },
       {
-       "t": "learn",
-       "text": {
-        "en": "Code can work with **any** Shape without knowing which one:",
-        "bn": "code যেকোনো Shape নিয়ে কাজ করতে পারে, কোনটা সেটা না জেনেই:"
-       },
-       "code": "Shape[] shapes = { new Square(), new Circle() };\nfor (Shape s : shapes) {\n    System.out.println(s.area());\n}",
-       "lang": "java",
-       "output": "9.0\n3.14"
-      },
-      {
        "t": "write",
        "kind": "blank",
        "prompt": {
@@ -3135,6 +3125,16 @@
        ]
       },
       {
+       "t": "learn",
+       "text": {
+        "en": "Now Square and Circle are both Shapes. Code can work with **any** Shape without knowing which one:",
+        "bn": "এখন Square আর Circle দুটোই Shape। code যেকোনো Shape নিয়ে কাজ করতে পারে, কোনটা সেটা না জেনেই:"
+       },
+       "code": "Shape[] shapes = { new Square(), new Circle() };\nfor (Shape s : shapes) {\n    System.out.println(s.area());\n}",
+       "lang": "java",
+       "output": "9.0\n3.14"
+      },
+      {
        "t": "tf",
        "q": {
         "en": "View.OnClickListener is an interface with one method, onClick.",
@@ -3155,7 +3155,7 @@
        },
        "code": "interface Shape { double area(); }\nclass Dot implements Shape {\n}",
        "line": 1,
-       "fix": "class Dot implements Shape { public double area() { return 0; } }",
+       "fix": "class Dot implements Shape { public double area() { return 0; }",
        "why": {
         "en": "Dot promises to be a Shape but doesn't write area().",
         "bn": "Dot Shape হওয়ার প্রতিশ্রুতি দেয় কিন্তু area() লেখে না।"
@@ -3691,10 +3691,10 @@
       {
        "t": "learn",
        "text": {
-        "en": "A method turns the average into a letter grade, and a loop prints the report:",
-        "bn": "একটা method গড়কে letter grade-এ বদলায়, আর একটা loop report print করে:"
+        "en": "A method turns the average into a letter grade. Then we make two students and a loop prints the report:",
+        "bn": "একটা method গড়কে letter grade-এ বদলায়। তারপর দুজন ছাত্র বানাই, আর একটা loop report print করে:"
        },
-       "code": "static String grade(double avg) {\n    if (avg >= 80) return \"A\";\n    if (avg >= 60) return \"B\";\n    return \"C\";\n}\n\nfor (Student s : students) {\n    System.out.println(s.name + \": \" + grade(s.average()));\n}",
+       "code": "static String grade(double avg) {\n    if (avg >= 80) return \"A\";\n    if (avg >= 60) return \"B\";\n    return \"C\";\n}\n\nStudent[] students = {\n    new Student(\"Rina\", new int[]{85, 90, 80}),\n    new Student(\"Sam\", new int[]{60, 70, 65})\n};\n\nfor (Student s : students) {\n    System.out.println(s.name + \": \" + grade(s.average()));\n}",
        "lang": "java",
        "output": "Rina: A\nSam: B"
       },
@@ -4435,7 +4435,7 @@
         "en": "3 is in 1..5.",
         "bn": "3 আছে 1..5-এর মধ্যে।"
        },
-       "code": "when (day) {\n    6, 7 -> println(\"Weekend\")\n    in 1..5 -> println(\"Weekday\")\n    else -> println(\"Not a day\")\n}",
+       "code": "val day = 3\nwhen (day) {\n    6, 7 -> println(\"Weekend\")\n    in 1..5 -> println(\"Weekday\")\n    else -> println(\"Not a day\")\n}",
        "lang": "kotlin",
        "output": "Weekday"
       },
@@ -6082,7 +6082,7 @@
      "minutes": 6,
      "title": {
       "en": "Logic: and, or, not",
-      "bn": "Logic: and, or, not"
+      "bn": "লজিক: and, or আর not"
      },
      "steps": [
       {
@@ -7564,6 +7564,19 @@
        "chips": [],
        "output": "3",
        "start": "    Question(\"1..3 includes 3\", true)"
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "If every answer is wrong, the message is \"Try again\".",
+        "bn": "সব উত্তর ভুল হলে বার্তা হবে \"Try again\"।"
+       },
+       "answer": true,
+       "why": {
+        "en": "score stays 0, so the 0 -> branch of when runs.",
+        "bn": "score 0-ই থাকে, তাই when-এর 0 -> অংশ চলে।"
+       },
+       "level": "easy"
       },
       {
        "t": "build",
@@ -12809,6 +12822,19 @@
        "level": "hard"
       },
       {
+       "t": "tf",
+       "q": {
+        "en": "Without SharedPreferences, the notes disappear when the app is closed.",
+        "bn": "SharedPreferences ছাড়া app বন্ধ করলে notes হারিয়ে যায়।"
+       },
+       "answer": true,
+       "why": {
+        "en": "An ArrayList only lives in memory; closing the app clears it.",
+        "bn": "ArrayList শুধু memory-তে থাকে; app বন্ধ করলে মুছে যায়।"
+       },
+       "level": "easy"
+      },
+      {
        "t": "build",
        "text": {
         "en": "Press **Open in KODRIX** and run it. Add a few notes, close the app completely and open it again. Then try to improve it: sort the notes, or confirm before Clear with an AlertDialog.",
@@ -15425,6 +15451,36 @@
        "file": "app/src/main/java/com/example/myapp/MainActivity.java"
       },
       {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "Fill in the view that turns one setting on or off.",
+        "bn": "যে view একটা setting চালু বা বন্ধ করে, সেটা লেখো।"
+       },
+       "code": "<___\n    android:id=\"@+id/dark\"\n    android:layout_width=\"wrap_content\"\n    android:layout_height=\"wrap_content\"\n    android:text=\"Dark mode\" />",
+       "answers": [
+        "Switch"
+       ],
+       "hint": {
+        "en": "On or off, like a light switch.",
+        "bn": "চালু বা বন্ধ, বাতির সুইচের মতো।"
+       },
+       "mistakes": [
+        {
+         "p": "CheckBox",
+         "why": {
+          "en": "A CheckBox also works, but a single setting reads better as a Switch.",
+          "bn": "CheckBox-ও চলে, কিন্তু একটা setting-এর জন্য Switch বেশি মানানসই।"
+         }
+        }
+       ],
+       "chips": [
+        "CheckBox",
+        "RadioButton",
+        "Toggle"
+       ]
+      },
+      {
        "t": "tf",
        "q": {
         "en": "Two RadioButtons outside a RadioGroup can both be selected.",
@@ -15691,6 +15747,36 @@
        "code": "if (text.contains(\"@\")) {\n    layout.setError(null);\n} else {\n    layout.setError(\"Please enter a valid email\");\n}",
        "lang": "java",
        "file": "app/src/main/java/com/example/myapp/MainActivity.java"
+      },
+      {
+       "t": "write",
+       "kind": "blank",
+       "prompt": {
+        "en": "The email is valid now. Clear the error.",
+        "bn": "এখন email ঠিক আছে। error মুছে দাও।"
+       },
+       "code": "layout.setError(___);",
+       "answers": [
+        "null"
+       ],
+       "hint": {
+        "en": "The empty value in Java.",
+        "bn": "Java-র ফাঁকা মান।"
+       },
+       "mistakes": [
+        {
+         "p": "\"\"",
+         "why": {
+          "en": "An empty text still leaves the error space. Use null.",
+          "bn": "ফাঁকা লেখা দিলেও error-এর জায়গা থেকে যায়। null দাও।"
+         }
+        }
+       ],
+       "chips": [
+        "\"\"",
+        "false",
+        "0"
+       ]
       },
       {
        "t": "tf",
@@ -15987,6 +16073,19 @@
         "bn": "toolbar সবসময় ওপরে।"
        },
        "lang": "xml",
+       "level": "easy"
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "To give many TextViews the same look, put that look in a style.",
+        "bn": "অনেক TextView-কে একই চেহারা দিতে, চেহারাটা একটা style-এ রাখো।"
+       },
+       "answer": true,
+       "why": {
+        "en": "Change the style once and every view using it updates.",
+        "bn": "style একবার বদলালে যারা ব্যবহার করে সবাই বদলে যায়।"
+       },
        "level": "easy"
       },
       {
@@ -16492,6 +16591,19 @@
        "why": {
         "en": "Auto-save is on by default, which is why the toolbar shows ▶ instead of a save button.",
         "bn": "auto-save default-ভাবে চালু, তাই toolbar-এ save বোতামের জায়গায় ▶ দেখায়।"
+       },
+       "level": "easy"
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "In the suggestion popup, the letters you've typed are highlighted.",
+        "bn": "suggestion popup-এ তুমি যে অক্ষরগুলো লিখেছো, সেগুলো উজ্জ্বল দেখায়।"
+       },
+       "answer": true,
+       "why": {
+        "en": "So you can see at a glance why each suggestion matches, even for short forms like tV for TextView.",
+        "bn": "তাই এক নজরে বোঝা যায় কোন suggestion কেন মিলল, এমনকি TextView-এর জন্য tV-এর মতো ছোট রূপেও।"
        },
        "level": "easy"
       },
