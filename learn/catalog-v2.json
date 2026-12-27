@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "courses": [
   {
    "id": "java",
@@ -16164,6 +16164,10 @@
     {
      "en": "Back up and share with GitHub and Explore",
      "bn": "GitHub আর Explore দিয়ে backup আর share"
+    },
+    {
+     "en": "Use the terminal, Logcat and offline builds",
+     "bn": "terminal, Logcat আর offline build ব্যবহার"
     }
    ],
    "modules": [
@@ -16198,6 +16202,18 @@
       "kx-07",
       "kx-08",
       "kx-09"
+     ]
+    },
+    {
+     "title": {
+      "en": "New in KODRIX 1.2",
+      "bn": "KODRIX 1.2-এ নতুন"
+     },
+     "lessons": [
+      "kx-10",
+      "kx-11",
+      "kx-12",
+      "kx-13"
      ]
     }
    ],
@@ -16656,8 +16672,8 @@
       {
        "t": "learn",
        "text": {
-        "en": "In the preview, **+ Widgets** opens a palette: drag TextView, Button, EditText or ImageView onto the screen. **Attributes** opens a panel to change size, text and colour without typing XML.",
-        "bn": "preview-তে **+ Widgets** একটা palette খোলে: TextView, Button, EditText বা ImageView টেনে screen-এ বসাও। **Attributes** একটা panel খোলে, যেখানে XML না লিখেই মাপ, লেখা আর রঙ বদলানো যায়।"
+        "en": "In the preview, **+ Widgets** opens a palette: pick TextView, Button, EditText or ImageView, then tap or drag where it goes. **Attributes** opens a panel to change size, text and colour without typing XML.",
+        "bn": "preview-তে **+ Widgets** একটা palette খোলে: TextView, Button, EditText বা ImageView বেছে নাও, তারপর যেখানে বসবে সেখানে চাপো বা টেনে আনো। **Attributes** একটা panel খোলে, যেখানে XML না লিখেই মাপ, লেখা আর রঙ বদলানো যায়।"
        }
       },
       {
@@ -17190,6 +17206,367 @@
       {
        "en": "Crashes: Tools → App logs (Logcat) → FATAL EXCEPTION",
        "bn": "crash: Tools → App logs (Logcat) → FATAL EXCEPTION"
+      }
+     ]
+    },
+    {
+     "id": "kx-10",
+     "minutes": 5,
+     "title": {
+      "en": "The terminal",
+      "bn": "Terminal"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "You'll run commands for your project in the built-in terminal.",
+        "bn": "তুমি built-in terminal-এ project-এর command চালাবে।"
+       },
+       "preview": null
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "In the editor, open **⋮ → Terminal**, or the **Terminal** tab in the bottom panel. It starts inside your project folder.",
+        "bn": "editor-এ **⋮ → Terminal** খোলো, অথবা নিচের panel-এর **Terminal** tab। এটা তোমার project folder-এর ভেতরে শুরু হয়।"
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Type **help** to see every command. **build** makes a debug APK, **build release** a signed one, **run** builds and installs, **logcat** shows your app's log and **tree** draws the folders. Everyday commands like **ls**, **cat**, **grep** and **cd** work too.",
+        "bn": "সব command দেখতে **help** লেখো। **build** debug APK বানায়, **build release** signed APK, **run** build করে install করে, **logcat** তোমার app-এর log দেখায় আর **tree** folder-গুলো এঁকে দেখায়। **ls**, **cat**, **grep**, **cd**-এর মতো রোজের command-ও চলে।"
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Tap **+** for another terminal tab and **✕** to close one. The key row above the keyboard gives Tab, arrows and Ctrl.",
+        "bn": "আরেকটা terminal tab-এর জন্য **+** চাপো, বন্ধ করতে **✕**। keyboard-এর উপরের key row-তে Tab, arrow আর Ctrl পাবে।"
+       }
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "Which command builds your app and installs it on the phone?",
+        "bn": "কোন command app build করে phone-এ install করে?"
+       },
+       "a": [
+        {
+         "en": "run",
+         "bn": "run"
+        },
+        {
+         "en": "build",
+         "bn": "build"
+        },
+        {
+         "en": "tree",
+         "bn": "tree"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "run builds and then installs; build only makes the APK.",
+        "bn": "run build করে তারপর install করে; build শুধু APK বানায়।"
+       }
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "help lists every command the terminal knows.",
+        "bn": "help terminal-এর জানা সব command দেখায়।"
+       },
+       "answer": true,
+       "why": {
+        "en": "Start with help whenever you forget a command.",
+        "bn": "command ভুলে গেলে help দিয়ে শুরু করো।"
+       },
+       "level": "easy"
+      }
+     ],
+     "recap": [
+      {
+       "en": "⋮ → Terminal or the Terminal tab",
+       "bn": "⋮ → Terminal অথবা Terminal tab"
+      },
+      {
+       "en": "help, build, run, logcat, tree",
+       "bn": "help, build, run, logcat, tree"
+      },
+      {
+       "en": "+ for a new tab, ✕ to close",
+       "bn": "নতুন tab-এ +, বন্ধ করতে ✕"
+      }
+     ]
+    },
+    {
+     "id": "kx-11",
+     "minutes": 5,
+     "title": {
+      "en": "Logcat and fixing crashes",
+      "bn": "Logcat আর crash ঠিক করা"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "You'll read your app's log and fix a crash with one tap.",
+        "bn": "তুমি app-এর log পড়বে আর এক চাপে crash ঠিক করবে।"
+       },
+       "preview": null
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Press ▶ Run, then open the **Logcat** tab in the bottom panel. While your app runs, its messages show here. **All**, **Warnings** and **Errors** filter them.",
+        "bn": "▶ Run চাপো, তারপর নিচের panel-এর **Logcat** tab খোলো। app চলার সময় তার message এখানে আসে। **All**, **Warnings** আর **Errors** দিয়ে ছাঁকা যায়।"
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "If the app crashes, a red card shows the error and the line it came from. Tap **Fix with AI** and the AI reads the crash and corrects your code.",
+        "bn": "app crash করলে একটা লাল card error আর কোন লাইন থেকে এসেছে দেখায়। **Fix with AI** চাপলে AI crash পড়ে তোমার code ঠিক করে দেয়।"
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Want to know if a line runs? Put the cursor **inside a function** and tap **⋮ → Log here**. A Log.d line is added and its message appears in Logcat. **Remove added logs** takes them all out later.",
+        "bn": "কোনো লাইন চলছে কিনা জানতে চাও? cursor **কোনো function-এর ভেতরে** রেখে **⋮ → Log here** চাপো। একটা Log.d লাইন বসবে আর তার message Logcat-এ দেখাবে। পরে **Remove added logs** সব সরিয়ে দেয়।"
+       }
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "Your app closed suddenly. What's the quickest fix?",
+        "bn": "তোমার app হঠাৎ বন্ধ হয়ে গেল। সবচেয়ে দ্রুত সমাধান?"
+       },
+       "a": [
+        {
+         "en": "Fix with AI on the red card",
+         "bn": "লাল card-এ Fix with AI"
+        },
+        {
+         "en": "Delete the project",
+         "bn": "project মুছে ফেলা"
+        },
+        {
+         "en": "Clear cache in Settings",
+         "bn": "Settings-এ Clear cache"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "The crash card already knows the error and the line.",
+        "bn": "crash card আগেই error আর লাইন জানে।"
+       }
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "Log here works anywhere, even between the imports.",
+        "bn": "Log here যেকোনো জায়গায় কাজ করে, import-এর মাঝেও।"
+       },
+       "answer": false,
+       "why": {
+        "en": "A log is code, so it must be inside a function.",
+        "bn": "log-ও code, তাই এটা function-এর ভেতরেই থাকতে হবে।"
+       },
+       "level": "medium"
+      }
+     ],
+     "recap": [
+      {
+       "en": "Logcat tab shows the running app's log",
+       "bn": "Logcat tab চলমান app-এর log দেখায়"
+      },
+      {
+       "en": "Red card + Fix with AI for crashes",
+       "bn": "crash-এ লাল card + Fix with AI"
+      },
+      {
+       "en": "Log here inside a function",
+       "bn": "Log here function-এর ভেতরে"
+      }
+     ]
+    },
+    {
+     "id": "kx-12",
+     "minutes": 5,
+     "title": {
+      "en": "Drag, drop and preview",
+      "bn": "Drag, drop আর preview"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "You'll place widgets by dragging them and preview Compose screens.",
+        "bn": "তুমি widget টেনে বসাবে আর Compose screen preview দেখবে।"
+       },
+       "preview": null
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Open a layout in **design** view and tap **+ Widgets**. Pick a widget, then tap or drag where it should go. In a ConstraintLayout KODRIX adds the constraints for that spot.",
+        "bn": "একটা layout **design** view-তে খুলে **+ Widgets** চাপো। একটা widget বেছে নাও, তারপর যেখানে বসবে সেখানে চাপো বা টেনে আনো। ConstraintLayout-এ KODRIX ওই জায়গার constraint নিজেই বসিয়ে দেয়।"
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "A new widget stays selected and **Attributes** opens, ready to edit. Hold a widget and drag it to move it.",
+        "bn": "নতুন widget বাছা অবস্থায় থাকে আর **Attributes** খুলে যায়। widget ধরে রেখে টানলে সরে যায়।"
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "For Compose code, open a Kotlin file with **@Composable** functions and tap **⋮ → Compose preview**. You see the UI without building the app.",
+        "bn": "Compose code-এর জন্য **@Composable** function আছে এমন Kotlin file খুলে **⋮ → Compose preview** চাপো। app build না করেই UI দেখবে।"
+       }
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "How do you move a widget that's already on the screen?",
+        "bn": "screen-এ আগে থেকে থাকা widget কীভাবে সরাবে?"
+       },
+       "a": [
+        {
+         "en": "Hold it and drag",
+         "bn": "ধরে রেখে টানো"
+        },
+        {
+         "en": "Delete and add again",
+         "bn": "মুছে আবার যোগ করো"
+        },
+        {
+         "en": "Open Explore",
+         "bn": "Explore খোলো"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "Holding picks the widget up so you can drop it elsewhere.",
+        "bn": "ধরে রাখলে widget উঠে আসে, অন্য জায়গায় রাখা যায়।"
+       }
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "Compose preview needs a full build first.",
+        "bn": "Compose preview-র আগে পুরো build লাগে।"
+       },
+       "answer": false,
+       "why": {
+        "en": "It draws the @Composable code directly, no build needed.",
+        "bn": "এটা @Composable code সরাসরি আঁকে, build লাগে না।"
+       },
+       "level": "easy"
+      }
+     ],
+     "recap": [
+      {
+       "en": "+ Widgets, then tap or drag the spot",
+       "bn": "+ Widgets, তারপর জায়গায় চাপো বা টানো"
+      },
+      {
+       "en": "Hold to move a widget",
+       "bn": "widget সরাতে ধরে রাখো"
+      },
+      {
+       "en": "⋮ → Compose preview for Compose",
+       "bn": "Compose-এর জন্য ⋮ → Compose preview"
+      }
+     ]
+    },
+    {
+     "id": "kx-13",
+     "minutes": 4,
+     "title": {
+      "en": "Templates and offline libraries",
+      "bn": "Template আর offline library"
+     },
+     "steps": [
+      {
+       "t": "goal",
+       "text": {
+        "en": "You'll reuse your own projects and build without internet.",
+        "bn": "তুমি নিজের project আবার ব্যবহার করবে আর net ছাড়া build করবে।"
+       },
+       "preview": null
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Made a project you like as a starting point? Tap **⋮ → Save as template**. Next time, **New project → My templates** makes a fresh copy with a new name and package.",
+        "bn": "শুরুর জন্য পছন্দের একটা project বানিয়েছ? **⋮ → Save as template** চাপো। পরেরবার **New project → My templates** নতুন নাম আর package দিয়ে একটা কপি বানাবে।"
+       }
+      },
+      {
+       "t": "learn",
+       "text": {
+        "en": "Open **⋮ → Library Manager**. Each library shows if it's ready offline. Tap **Download**, or **Download all for offline**, once while online. After that, ▶ Run builds without internet.",
+        "bn": "**⋮ → Library Manager** খোলো। প্রতিটা library offline-এ তৈরি কিনা দেখায়। net থাকা অবস্থায় একবার **Download** বা **Download all for offline** চাপো। তারপর ▶ Run net ছাড়াই build করে।"
+       }
+      },
+      {
+       "t": "choice",
+       "q": {
+        "en": "Where do your saved templates appear?",
+        "bn": "তোমার রাখা template কোথায় দেখাবে?"
+       },
+       "a": [
+        {
+         "en": "New project → My templates",
+         "bn": "New project → My templates"
+        },
+        {
+         "en": "Explore",
+         "bn": "Explore"
+        },
+        {
+         "en": "Settings",
+         "bn": "Settings"
+        }
+       ],
+       "c": 0,
+       "why": {
+        "en": "They sit with the other templates when you start a project.",
+        "bn": "project শুরু করার সময় অন্য template-এর সাথেই থাকে।"
+       }
+      },
+      {
+       "t": "tf",
+       "q": {
+        "en": "You must be online every time you build.",
+        "bn": "প্রতিবার build করতে net লাগবে।"
+       },
+       "answer": false,
+       "why": {
+        "en": "Download the libraries once and builds work offline.",
+        "bn": "library একবার নামালে build offline-এ চলে।"
+       },
+       "level": "easy"
+      }
+     ],
+     "recap": [
+      {
+       "en": "⋮ → Save as template",
+       "bn": "⋮ → Save as template"
+      },
+      {
+       "en": "New project → My templates",
+       "bn": "New project → My templates"
+      },
+      {
+       "en": "Library Manager → Download all for offline",
+       "bn": "Library Manager → Download all for offline"
       }
      ]
     }
